@@ -251,6 +251,8 @@ Las patrullas son encuentros esporádicos, así que no deben ser la única vía 
 - El vendedor ofrece una alternativa más segura que negociar con un enemigo superviviente, pero exige gastar recursos.
 - La información debe ser útil sin garantizar que los animales sigan exactamente en el lugar indicado.
 - Los bienes aceptados, el precio y la precisión de los datos todavía están por definir.
+- Los vendedores pueden tener perfiles de información distintos: un comerciante generalista ofrece rumores amplios y baratos; un cazador/rastreador puede vender avistamientos más recientes y específicos; un comerciante itinerante o informante especializado puede ofrecer datos raros y costosos.
+- La calidad de una pista puede comunicarse mediante zona, especie probable, antigüedad y origen del testimonio (directo, de terceros o rumor), sin convertirla en una garantía de encontrar animales.
 
 ### Regla general de acceso a información
 
