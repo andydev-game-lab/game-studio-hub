@@ -1,0 +1,104 @@
+# GAME-001 — Backlog de diseño
+
+> Registro de ideas, preguntas y sistemas que ya surgieron en conversaciones y que necesitan profundización. Este documento no convierte cada idea en requisito de la primera demo.
+
+## Estados
+
+- **Captured:** idea registrada; falta profundizar.
+- **Exploring:** se está discutiendo.
+- **Defined:** concepto suficientemente descrito.
+- **Validated:** probado mediante prototipo o evidencia.
+- **Accepted:** decisión aprobada para el alcance del proyecto.
+- **Deferred:** se conserva para después.
+- **Dropped:** descartado.
+
+## Prioridades provisionales
+
+- **P0:** necesario para definir la experiencia mínima de la demo.
+- **P1:** importante para la identidad del juego, pero puede quedar fuera del primer prototipo.
+- **P2:** expansión o profundidad futura.
+- **Unranked:** todavía no se ha priorizado.
+
+## Experiencia, mundo y navegación
+
+| ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
+|---|---|---|---|---|---|
+| DB-001 | Fantasía y bucle principal | Explorador independiente; expediciones, observación, rastreo, cacería y preparación | Definir secuencia jugable y objetivo de la primera demo | Exploring | P0 |
+| DB-002 | Apertura y premisa | Persona común; foro sobre zona misteriosa; viaje y accidente | Detonante personal, secuencia y duración del tutorial | Captured | Unranked |
+| DB-003 | Estructura del mundo | Dos islas grandes y región oceánica | Escala, conectividad, distancias y límites de la demo | Captured | P1 |
+| DB-004 | Biomas | Selvas, bosques, ríos, lagos, costas, montañas, pantanos, zonas áridas y volcánicas | Distribución y transiciones ecológicas | Captured | P1 |
+| DB-005 | Mapa | Mostrar campamentos y apoyar navegación/exploración | Estilo, capas, marcadores, niebla, actualización y conocimiento del protagonista | Captured | P0 |
+| DB-006 | Misterio ambiental | Ruinas, instalaciones abandonadas e indicios ambiguos | Lenguaje visual, frecuencia y límites de explicación | Captured | P1 |
+| DB-007 | Exploración vertical | Cuevas, túneles, instalaciones subterráneas, cañones y barrancos | Accesos, navegación y recompensas | Captured | P2 |
+
+## Fauna, cacería y rastreo
+
+| ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
+|---|---|---|---|---|---|
+| DB-008 | Ecosistema | Manadas, territorios, migraciones, alimentación, descanso y relaciones entre especies | Modelo ecológico mínimo y reglas de simulación | Exploring | P0 |
+| DB-009 | Rastreo | Huellas, excrementos, vegetación dañada, sonidos y cadáveres | Lectura, fiabilidad, degradación por clima y UX | Captured | P1 |
+| DB-010 | Daño anatómico | Consecuencias físicas sin barras de vida ni daño numérico | Anatomía por especie, tejidos, armas, munición y feedback | Defined | P1 |
+| DB-011 | Memoria individual | Memoria básica para todos; seguimiento profundo selectivo; lesiones y conducta persistentes; sin venganza | Criterios exactos, duración, persistencia y rendimiento | Defined | P1 |
+| DB-012 | Diario del explorador | Registro automático, dibujos, mapas, notas subjetivas e hipótesis imperfectas | Interfaz, organización, correcciones y progresión del conocimiento | Captured | P1 |
+| DB-013 | Ejemplares distintivos | Cicatrices, cuernos rotos, tamaño, edad y rasgos territoriales | Frecuencia, reconocimiento y variedad visual | Captured | P2 |
+| DB-014 | Efectos de la cacería | Fauna puede evitar rutas o zonas perturbadas; sin extinción literal | Escala temporal y recuperación de zonas | Captured | P2 |
+| DB-015 | Cadáveres y carroñeros | Cadáveres pueden atraer fauna y generar actividad temporal | Descomposición, duración y riesgo | Captured | P2 |
+
+## Supervivencia, campamentos y fabricación
+
+| ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
+|---|---|---|---|---|---|
+| DB-016 | Tutorial de supervivencia | Equipo básico, caza de fauna moderna y escape tras ataque | Recursos iniciales y ritmo de aprendizaje | Captured | P0 |
+| DB-017 | Recolección y crafting | Recolectar recursos tras escapar y construir un campamento | Recetas, categorías, herramientas y límites | Captured | P1 |
+| DB-018 | Campamentos | Refugios de lona/palos que evolucionan a estructuras de madera y cercas | Construcción, defensa, mantenimiento y guardado | Captured | P1 |
+| DB-019 | Múltiples campamentos | Construir varios y verlos en el mapa | Gestión, almacenamiento y viaje entre ellos | Captured | P2 |
+
+## Vehículos y expediciones
+
+| ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
+|---|---|---|---|---|---|
+| DB-020 | Progresión de vehículos | Libertad con requisitos de piezas, combustible, conocimiento y preparación | Reglas que eviten saltarse la progresión | Exploring | P1 |
+| DB-021 | Bicicleta y motocicleta | Movilidad ligera; bicicleta silenciosa y sin combustible | Terreno, ruido, velocidad y mantenimiento | Captured | P2 |
+| DB-022 | Jeeps | Jeep ligero abierto y jeep grande cerrado | Protección, capacidad, consumo y diferencias | Captured | P2 |
+| DB-023 | Pick-up y camión | Carga, expedición y transporte pesado | Capacidades, remolques y restricciones | Captured | P2 |
+| DB-024 | Remolques | Carga, cadáveres/restos grandes, combustible y vehículos pequeños | Enganche, peso, estabilidad y uso | Captured | P2 |
+| DB-025 | Vehículos acuáticos | Bote inflable, lancha, velero y barco pesquero de vapor | Roles, autonomía, clima y navegación | Captured | P1 |
+| DB-026 | Barco como campamento móvil | Embarcación grande deteriorada, reparable y modular; dormir, almacenar, taller, procesamiento y carga | Módulos, espacio, energía, mantenimiento y bucle de expedición | Exploring | P1 |
+| DB-027 | Vehículos especiales | Anfibios y de oruga mencionados como posibilidades | Determinar si aportan algo a la demo o se difieren | Deferred | P3 |
+
+## Humanos, economía y puntos de interés
+
+| ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
+|---|---|---|---|---|---|
+| DB-028 | Comerciantes fijos | Ubicaciones permanentes y especialidades con inventario rotatorio | Economía, abastecimiento, precios y descubrimiento | Captured | P2 |
+| DB-029 | Comerciantes itinerantes | Apariciones ocasionales y artículos raros/especializados | Frecuencia, señales y reglas de aparición | Captured | P3 |
+| DB-030 | Hallazgos únicos | Armas y vehículos pueden encontrarse en el mundo | Diseño de recompensas y equilibrio | Captured | P2 |
+| DB-031 | Patrullas humanas | Encuentros raros, hostiles y de origen ambiguo | Composición, frecuencia y reglas de aparición | Captured | P2 |
+| DB-032 | Sistema de señales | Disparos, vehículos, fogatas, humo, construcción y explosiones pueden atraer investigación | Propagación, percepción, clima, terreno y ruido ambiental | Exploring | P1 |
+| DB-033 | Interacción patrullas-fauna | Patrullas pueden disparar a animales, alterar manadas o atraer depredadores | Reglas y consecuencias sistémicas | Captured | P2 |
+
+## Producción y dirección
+
+| ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
+|---|---|---|---|---|---|
+| DB-034 | Dirección visual | Pixel art | Resolución, escala, cámara, paleta y referencias | Captured | P1 |
+| DB-035 | Audio | Importancia de sonidos de fauna, rastros y señales humanas implícita en el diseño | Paisajes sonoros, audio espacial y feedback | Captured | P2 |
+| DB-036 | Arquitectura de simulación | Simulación detallada cerca y resumida lejos | Niveles de simulación, persistencia y presupuestos | Captured | P1 |
+| DB-037 | Alcance de demo | Se quiere una demo, no un juego completo | Elegir un slice pequeño que valide la fantasía principal | Todo | P0 |
+
+## Próximos temas recomendados
+
+1. Definir el bucle principal y la experiencia mínima de la demo.
+2. Diseñar el mapa: qué representa, cómo se descubre y qué información conoce el protagonista.
+3. Definir el diario como interfaz y sistema de conocimiento.
+4. Elegir qué vehículos y qué parte de la progresión entran en el primer prototipo.
+5. Delimitar un ecosistema pequeño pero convincente para validar fauna, rastreo y cacería.
+
+## Regla de mantenimiento
+
+Cuando una conversación produzca una idea duradera:
+1. Añadirla aquí si todavía necesita profundización.
+2. Actualizar el brief si cambia la visión general.
+3. Crear o actualizar un documento de sistema cuando alcance suficiente definición.
+4. Registrar en el decision log únicamente las decisiones relevantes que hayan sido aceptadas.
+5. No convertir automáticamente una idea capturada en requisito de la demo.
