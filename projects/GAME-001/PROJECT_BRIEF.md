@@ -120,6 +120,28 @@ Se contemplan:
 
 La simulación debe ser detallada cerca del jugador y resumida a distancia para controlar el coste de rendimiento.
 
+### Estilos de cacería: profundidad opcional
+
+El juego no busca ser un simulador estricto. La dirección aceptada es ofrecer un mismo mundo que admita tanto una cacería metódica como una experiencia arcade de acción directa.
+
+- **Cacería metódica:** el jugador puede rastrear, estudiar animales, preparar equipo, elegir munición, calcular distancias y trayectoria, utilizar armas de cerrojo o silenciadores y buscar impactos precisos.
+- **Cacería arcade:** el jugador puede priorizar encuentros rápidos, utilizar rifles de asalto o escopetas y enfrentarse directamente a los animales sin estudiar previamente cada señal.
+- Ambos estilos deben ser viables. La profundidad de los sistemas es una posibilidad que el jugador puede aprovechar, no una obligación para poder divertirse o abatir una presa.
+- La acción directa puede resolver un encuentro, pero no concede automáticamente el mismo conocimiento que observar, rastrear y estudiar al animal.
+- El conocimiento funciona como recompensa: puede ayudar a reconocer rastros, identificar vulnerabilidades anatómicas, anticipar comportamientos y encontrar mejores oportunidades. No debe convertirse en una barrera obligatoria.
+
+### Zonas de actividad y puntos de encuentro
+
+Se contempla una combinación de fauna dinámica y oportunidades de encuentro más predecibles:
+
+- **Zonas de actividad:** áreas donde determinadas especies suelen aparecer por razones ambientales, como alimentación, agua, descanso o desplazamiento.
+- **Puntos de encuentro:** lugares que facilitan encontrar fauna y ofrecen oportunidades de cacería más directas.
+- **Apariciones controladas:** algunos encuentros pueden generar animales al aproximarse el jugador, sujetos a condiciones de diseño y coherencia del mundo.
+- No todos los animales necesitan existir como entidades simuladas individualmente en todo momento. Se puede utilizar una simulación resumida a distancia y activar comportamientos detallados cerca del jugador.
+- Los puntos de encuentro no deben eliminar la sensación de mundo vivo ni garantizar siempre el mismo animal o resultado.
+
+Las reglas concretas de aparición, frecuencia y persistencia todavía están por diseñarse.
+
 ### Daño anatómico
 
 - No se quieren barras de vida ni números de daño visibles.
