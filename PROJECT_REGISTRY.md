@@ -19,7 +19,7 @@ The registry tracks the studio's demo projects. Update it whenever a project is 
 
 | ID | Project | Repository | Status | Priority | Demo objective |
 |---|---|---|---|---|---|
-| — | No projects registered yet | — | — | — | Add the first project through [New Project](docs/NEW_PROJECT.md). |
+| GAME-001 | Cacería de dinosaurios (nombre de trabajo) | Pending — slug and project repository not yet created | Design | Unranked | Capture and refine the concept; define a bounded playable demo. |
 
 ## Rules
 - Assign sequential IDs: `GAME-001`, `GAME-002`, etc. Never reuse an ID.
