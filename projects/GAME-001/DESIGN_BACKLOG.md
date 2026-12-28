@@ -23,7 +23,7 @@
 
 | ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
 |---|---|---|---|---|---|
-| DB-001 | Fantasía y bucle principal | Explorador independiente; expediciones, observación, rastreo, cacería y preparación | Definir secuencia jugable y objetivo de la primera demo | Exploring | P0 |
+| DB-001 | Fantasía y bucle principal | Cacería profunda en un mundo vivo: rastrear, observar, interpretar y cazar por entender, no solo por disparar. Primer ciclo propuesto: preparar, localizar, interpretar, aproximarse/decidir, actuar/evaluar, registrar y regresar o continuar | Validar el ciclo con escenarios concretos y definir el objetivo de la primera demo | Exploring | P0 |
 | DB-002 | Apertura y premisa | Persona común; foro sobre zona misteriosa; viaje y accidente | Detonante personal, secuencia y duración del tutorial | Captured | Unranked |
 | DB-003 | Estructura del mundo | Dos islas grandes y región oceánica | Escala, conectividad, distancias y límites de la demo | Captured | P1 |
 | DB-004 | Biomas | Selvas, bosques, ríos, lagos, costas, montañas, pantanos, zonas áridas y volcánicas | Distribución y transiciones ecológicas | Captured | P1 |
