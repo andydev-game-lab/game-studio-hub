@@ -114,6 +114,24 @@ El jugador escucha vegetación en movimiento, ramas crujiendo y llamados. Puede 
 
 El jugador encuentra un cadáver con huellas de distintos tamaños, marcas de mordidas y carroñeros. Puede investigar o esperar a distancia para ver si otros animales regresan. La presencia del depredador no está garantizada.
 
+## Información obtenida de patrullas humanas
+
+El jugador también puede conseguir información sobre fauna a través de humanos hostiles, sin tener que rastrear personalmente cada objetivo.
+
+Escenario propuesto:
+
+1. El jugador se enfrenta a una patrulla y deja vivo a un último integrante.
+2. Puede ofrecerle un soborno a cambio de una ubicación donde se haya observado fauna, por ejemplo una manada o una zona de actividad.
+3. Para obtener la información debe dejar vivo al informante.
+4. El superviviente puede alertar a sus refuerzos sobre la última posición conocida del jugador.
+5. El jugador debe abandonar la zona y escapar antes de que lleguen los refuerzos.
+
+La ubicación revelada funciona como una pista útil para llegar a una oportunidad de cacería, no necesariamente como una coordenada exacta ni como garantía de que los animales sigan allí. La información podría variar en precisión o antigüedad, pero esos parámetros todavía no están definidos.
+
+La interacción debe mantenerse sencilla. No se está proponiendo por ahora un sistema complejo de secuestro, interrogatorio o sigilo: el núcleo es intercambiar dinero por información y asumir el riesgo de haber dejado vivo a un enemigo.
+
+Este canal complementa los métodos orgánicos de descubrimiento y los puntos de encuentro: permite al jugador que busca acción conseguir una dirección rápidamente, mientras que el mundo y la fauna conservan su comportamiento dinámico.
+
 ## Conocimiento como recompensa opcional
 
 El conocimiento acumulado puede ayudar a:
