@@ -141,6 +141,44 @@ Las patrullas son esporádicas, por lo que no deben ser la única fuente de info
 - La información debe ser útil, pero no garantizar que los animales continúen exactamente en el lugar indicado.
 - El tipo de bienes aceptados, los precios y la fiabilidad de cada vendedor quedan pendientes de diseño.
 
+## Perfiles de vendedores como fuentes de información
+
+Los vendedores no tienen que ofrecer el mismo tipo ni la misma calidad de información. Su conocimiento depende de su oficio, sus contactos y los lugares que frecuentan. Estos perfiles son propuestas iniciales, no clases definitivas de NPC.
+
+### Comerciante generalista
+
+- Puede compartir rumores baratos o comentarios sobre actividad reciente en los alrededores.
+- La información suele ser amplia: una zona, un río o un valle donde se han visto animales.
+- Puede estar incompleta, ser antigua o proceder de terceros.
+- Es una primera opción accesible para quien quiere una pista sin gastar demasiado.
+
+### Cazador, rastreador o guía local
+
+- Tiene experiencia observando fauna y leyendo rastros.
+- Puede ofrecer avistamientos más recientes, especies probables, tamaño aproximado de grupos o señales de actividad.
+- Sus datos suelen ser más útiles y específicos, por lo que cuestan más.
+- No garantiza que la presa permanezca en el lugar cuando llegue el jugador.
+
+### Comerciante itinerante o informante especializado
+
+- Aparece ocasionalmente y puede tener contactos o información difícil de conseguir.
+- Puede ofrecer rumores sobre especies poco comunes, depredadores grandes o zonas remotas.
+- Su información puede ser exclusiva, pero también cara y no necesariamente perfecta.
+- Su disponibilidad limitada hace que encontrarlo sea una oportunidad, no un servicio permanente.
+
+### Cómo presentar la información
+
+La compra debe comunicar qué está pagando el jugador sin revelar certezas que el vendedor no puede tener. Una oferta puede indicar:
+
+- **Zona:** región general o punto aproximado.
+- **Avistamiento:** especie o tipo de animal observado, si se conoce.
+- **Antigüedad:** reciente, de hace un tiempo o desconocida.
+- **Confianza:** testimonio directo, información de terceros o simple rumor.
+
+La interfaz no necesita mostrar porcentajes de probabilidad. Puede expresar la calidad mediante texto y contexto: “lo vi ayer”, “un viajero me lo contó” o “suelen pasar por ese valle”.
+
+Los perfiles pueden compartir información si tienen la misma fuente; no se debe inventar conocimiento omnisciente para diferenciar inventarios.
+
 ## Regla general: información por riesgo, compra u observación
 
 El jugador dispone de tres vías complementarias para encontrar ubicaciones de fauna:
