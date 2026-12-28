@@ -243,6 +243,25 @@ Se propone que, después de un enfrentamiento, el jugador pueda dejar vivo a un 
 
 Siguen pendientes las condiciones para que haya un superviviente, el coste del soborno, la precisión y antigüedad de la información, y el tiempo de respuesta de los refuerzos.
 
+### Información comprada a vendedores
+
+Las patrullas son encuentros esporádicos, así que no deben ser la única vía para conseguir información rápida sobre fauna. El jugador también puede acudir a vendedores y pagar o entregar algo de valor a cambio de datos sobre zonas donde se hayan visto animales.
+
+- La información nunca se entrega gratis: puede costar dinero o bienes mediante trueque.
+- El vendedor ofrece una alternativa más segura que negociar con un enemigo superviviente, pero exige gastar recursos.
+- La información debe ser útil sin garantizar que los animales sigan exactamente en el lugar indicado.
+- Los bienes aceptados, el precio y la precisión de los datos todavía están por definir.
+
+### Regla general de acceso a información
+
+El jugador puede obtener pistas de ubicación por tres vías complementarias:
+
+1. **Observación y rastreo:** invierte tiempo y esfuerzo en leer el entorno.
+2. **Compra o trueque:** entrega dinero o bienes a un vendedor.
+3. **Soborno a una patrulla:** obtiene información a cambio de asumir el riesgo de alertar a los refuerzos.
+
+La información tiene un coste en todos los casos: tiempo/esfuerzo, recursos o exposición táctica. Ninguna vía debe ser obligatoria.
+
 ## Alcance y límites actuales
 
 - El objetivo es una demo/prototipo, no diseñar de entrada un juego completo.
