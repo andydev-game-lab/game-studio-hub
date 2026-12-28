@@ -1,0 +1,223 @@
+# GAME-001 — Cacería de dinosaurios
+
+> **Documento de captura del concepto.** No es el GDD definitivo. Consolida las ideas conversadas hasta el 27 de diciembre de 2026 para evitar perder contexto mientras el diseño sigue evolucionando.
+
+## Estado
+
+- **ID:** GAME-001
+- **Nombre de trabajo:** Cacería de dinosaurios
+- **Nombre comercial:** Pendiente
+- **Repositorio individual:** Pendiente de crear; falta definir un slug.
+- **Etapa:** Design — concepto en definición
+- **Tipo de proyecto:** Demo / prototipo, no juego completo.
+- **Dirección visual conversada:** Pixel art.
+- **Referencias:** Carnivores como inspiración general de fantasía de cacería y exploración; no se busca copiar sus sistemas ni identidad.
+
+## Pitch provisional
+
+Una persona común, cansada de su rutina en una gran ciudad, descubre en internet relatos sobre una región remota donde desaparecen barcos y aviones. Decide viajar por su cuenta para explorarla. Tras un accidente durante una tormenta, despierta en un territorio desconocido habitado por fauna moderna y prehistórica. Sin una organización que le dé órdenes ni una campaña que limite su libertad, tendrá que explorar, rastrear, cazar, recolectar, improvisar refugios y descubrir qué clase de lugar es ese.
+
+La explicación del misterio no debe quedar resuelta de forma definitiva. El mundo contiene pistas ambientales que permiten distintas interpretaciones.
+
+## Fantasía del jugador
+
+Ser un explorador independiente en un territorio inmenso y peligroso, donde la cacería es una actividad de observación, preparación y lectura del entorno, no simplemente disparar a objetivos. El jugador construye su propia historia a través de expediciones, encuentros con fauna, descubrimientos y decisiones logísticas.
+
+## Pilares provisionales
+
+1. **Exploración libre:** el mundo no se divide en niveles cerrados ni depende de una campaña que dicte cada actividad.
+2. **Fauna como animales:** los dinosaurios forman parte de ecosistemas y no son jefes colocados para el jugador.
+3. **Cacería basada en observación:** rastros, anatomía, comportamiento y condiciones del entorno importan.
+4. **Preparación y logística:** equipo, vehículos, combustible, carga, campamentos y embarcaciones habilitan expediciones.
+5. **Misterio ambiental:** instalaciones, ruinas y señales sugieren explicaciones sin confirmar una única verdad.
+6. **Historias emergentes:** el mundo y sus sistemas deben producir experiencias memorables sin depender de misiones tradicionales.
+
+## Premisa y apertura
+
+- El protagonista es una persona común; no es un mercenario, científico ni profesional contratado.
+- Vive en un departamento en una gran ciudad y está cansado de su rutina.
+- El detonante personal exacto no está decidido; se han mencionado como posibilidades un despido o una ruptura.
+- Encuentra un foro en internet que habla de una zona misteriosa, comparable en leyenda al Triángulo de las Bermudas, donde desaparecen embarcaciones y aviones.
+- Decide viajar para convertirse en explorador y escapar de su rutina.
+- Una tormenta, remolino o accidente provoca que termine en el territorio.
+- No hay una organización que le asigne misiones ni compañeros que dirijan la aventura.
+- Estar solo significa que la experiencia es individual y autónoma; no implica que necesariamente sea el único ser humano en el territorio.
+
+## Mundo y geografía
+
+La estructura general contempla dos grandes islas separadas por una región oceánica.
+
+### Primera isla
+
+- Región inicial, de carácter principalmente tropical y con una fantasía clásica de dinosaurios.
+- Es comparativamente más accesible, pero no completamente segura.
+- Incluye selvas, ríos, lagos, costas, montañas, pantanos y otros biomas.
+- Introduce progresivamente movimiento, cacería, rastreo, supervivencia y vehículos.
+
+### Región oceánica
+
+- Espacio de exploración entre ambas islas, con otras islas, zonas profundas, fauna marina, restos y secretos.
+- Botes pequeños no deberían poder cruzar de forma fiable debido a condiciones climáticas, autonomía y peligros marinos.
+- La travesía requiere una embarcación grande y preparación logística.
+- El océano no debe sentirse como una pantalla de transición vacía.
+
+### Segunda isla
+
+- También es un territorio variado, con selvas, bosques, pantanos, montañas, zonas volcánicas y áridas, entre otros biomas.
+- Es más hostil por sus condiciones y terrenos, no porque esté limitada a un único bioma.
+- Debe conservar oportunidades de exploración, secretos y ecosistemas completos.
+- Ambas islas siguen siendo relevantes después de cruzar el océano.
+
+### Exploración vertical y ambiental
+
+Se contemplan cuevas, túneles, instalaciones subterráneas, ríos, cañones, barrancos y montañas. Las ruinas e instalaciones abandonadas pueden sugerir experimentos, compañías o fenómenos extraños, pero el juego no confirma una explicación definitiva.
+
+## Introducción y tutorial
+
+- El jugador aparece en un campamento inicial.
+- Cuenta con equipo básico: rifle viejo, cuchillo de caza/supervivencia, ropa sencilla de explorador, pocas municiones y suministros.
+- Comienza sin vehículo.
+- Aprende a moverse, observar y cazar animales modernos pequeños o medianos, como jabalíes, cerdos y venados.
+- Al regresar al campamento ocurre un ataque de una criatura grande. Se han mencionado T. rex o Spinosaurus como posibilidades, sin decidir especie ni convertirlo en el antagonista definitivo.
+- El jugador escapa hacia una zona boscosa o remota con recursos limitados.
+- A partir de ahí comienza la aventura abierta: recolectar recursos y construir un nuevo campamento.
+- El evento de ataque no debe estar acoplado al sistema de guardado de manera que guardar partida castigue al jugador.
+
+## Cacería, rastreo y fauna
+
+La fauna debe sentirse viva y tener comportamientos propios. El jugador puede encontrar animales directamente o rastrearlos mediante huellas, excrementos, vegetación dañada, sonidos y otros indicios.
+
+Se contemplan:
+- Manadas, grupos y ejemplares separados.
+- Alimentación, descanso, desplazamiento, migraciones y protección de crías.
+- Depredación, competencia, intimidación, huida y carroñeo.
+- Rutas variables que pueden cambiar por lluvia, depredadores, perturbaciones o disponibilidad de recursos.
+- Cadáveres que atraen carroñeros y pueden generar actividad temporal.
+- Ejemplares con rasgos distintivos: cicatrices, cuernos rotos, tamaño, edad o comportamiento territorial.
+- Efectos temporales de la presión del jugador: la fauna puede evitar rutas o zonas donde ha habido cacería repetida.
+- No se busca simular genética ni una ecología científica total, ni permitir extinciones literales por la actividad del jugador.
+
+La simulación debe ser detallada cerca del jugador y resumida a distancia para controlar el coste de rendimiento.
+
+### Daño anatómico
+
+- No se quieren barras de vida ni números de daño visibles.
+- Los impactos tienen consecuencias según región anatómica, tejidos, protección de la especie, arma, munición y ángulo.
+- Las señales se comunican mediante postura, cojera, sangrado, respiración, movilidad y comportamiento.
+- Un animal puede seguir peleando herido o huir por miedo sin tener una lesión grave.
+- Las lesiones pueden sanar, cicatrizar o dejar consecuencias duraderas.
+- El jugador aprende observando las reacciones, no leyendo una etiqueta que revele el estado exacto.
+
+### Memoria individual de fauna
+
+Se propone memoria básica para todos los animales y seguimiento profundo para determinados ejemplares. La memoria profunda puede conservar rasgos físicos, lesiones, experiencias y cambios conductuales. No debe convertirse en un sistema de venganza ni hacer que los animales busquen al jugador. Ver el documento [Memoria individual de fauna](systems/fauna/individual-memory.md).
+
+## Diario del explorador
+
+El diario registra automáticamente aquello que el protagonista observa durante sus expediciones:
+- Animales, huellas, rastros y comportamientos.
+- Lesiones y rasgos físicos.
+- Territorios, desplazamientos y relaciones entre especies.
+- Materiales, lugares, estructuras y misterios.
+- Recorridos y acontecimientos importantes de expediciones.
+
+El diario tiene personalidad: puede incluir notas subjetivas, dibujos, mapas, hipótesis y errores. No es una enciclopedia omnisciente. El conocimiento del protagonista puede ser incompleto o incorrecto y corregirse con nuevas observaciones. El conocimiento del jugador y el del protagonista no siempre coinciden.
+
+## Campamentos
+
+- Refugios improvisados con lonas y palos.
+- Evolución hacia estructuras más resistentes con cercas, paredes de madera y construcciones sencillas.
+- La finalidad es ofrecer seguridad razonable, no crear fortalezas de concreto ni bases de lujo.
+- Se podrán construir varios campamentos y consultarlos en el mapa.
+
+## Vehículos y logística
+
+Los vehículos son herramientas de transporte, exploración y carga; no simples desbloqueos de velocidad. Su uso depende de combustible, piezas, mantenimiento, terreno, ruido y capacidad de carga.
+
+### Terrestres conversados
+
+- Bicicleta: silenciosa, sin combustible, útil en distancias cortas.
+- Motocicleta.
+- Jeep ligero abierto, estilo Willys.
+- Jeep grande cerrado, con mayor protección y almacenamiento.
+- Pick-up todoterreno, carga y remolques.
+- Camión de expedición o carga pesada.
+- Remolques para carga, restos grandes, combustible o vehículos pequeños.
+
+No se contemplan sedanes convencionales como parte de la identidad principal de vehículos.
+
+### Acuáticos conversados
+
+- Bote inflable.
+- Lancha pequeña.
+- Velero.
+- Barco pesquero grande de vapor, concebido como plataforma de expedición y campamento móvil.
+
+El barco grande puede repararse y modularse con espacios para dormir, almacenar, trabajar, procesar recursos, transportar carga y navegar. Los módulos compiten por espacio disponible. El barco se encuentra deteriorado y requiere reparación y mejoras.
+
+Vehículos anfibios y de oruga se mencionaron como posibilidades secundarias, no como requisitos.
+
+### Progresión
+
+Se busca libertad con progresión guiada: el jugador podría encontrar temprano un vehículo avanzado, pero no necesariamente podrá operarlo de forma efectiva sin piezas, combustible, conocimiento o preparación. La progresión no debe depender únicamente del dinero.
+
+## Comerciantes y puntos de intercambio
+
+- Comerciantes fijos con ubicaciones permanentes y especialidades.
+- Inventarios rotatorios dentro de su categoría.
+- Especialidades posibles: armas, equipamiento, mecánica, supervivencia y fauna/rastreo.
+- Comerciantes itinerantes u ocultos que aparecen ocasionalmente y ofrecen artículos raros o especializados.
+- Armas y vehículos especiales también pueden encontrarse en ubicaciones únicas o mediante exploración, no solamente comprarse.
+- Se imaginan puestos aislados, talleres y estaciones de intercambio, no ciudades convencionales.
+- El origen de estos comerciantes y puestos puede permanecer misterioso.
+
+## Patrullas humanas hostiles
+
+- Grupos humanos que parecen mercenarios o patrullas organizadas.
+- Son encuentros poco frecuentes pero intensos; puede pasar mucho tiempo sin ver personas y luego escucharse motores o voces.
+- Al detectar al jugador pueden intentar matarlo.
+- Su identidad, organización y propósito no se explican de forma definitiva.
+- Pueden estar protegiendo instalaciones o buscando algo, pero son interpretaciones, no hechos confirmados.
+- El botín debe ser moderado y no entregar equipo excepcional con tanta frecuencia que rompa la progresión.
+
+### Señales, ruido e investigación
+
+Las patrullas pueden reaccionar a señales como disparos, vehículos, fogatas, humo, construcción y explosiones. La distancia, el terreno, la vegetación, el clima y el ruido ambiental influyen.
+
+Pueden investigar sin encontrar al jugador. Este puede esconderse y evitar el contacto. Las patrullas también pueden interactuar con la fauna: disparar a dinosaurios, alterar manadas, asustar animales o atraer depredadores.
+
+No deben aparecer automáticamente como castigo por cada acción del jugador.
+
+## Alcance y límites actuales
+
+- El objetivo es una demo/prototipo, no diseñar de entrada un juego completo.
+- La idea todavía no tiene nombre definitivo.
+- No hay motor, plataforma, perspectiva final, duración de demo ni alcance de contenido aprobados en este documento.
+- No se ha definido una historia principal que explique el misterio.
+- No se debe asumir que todas las ideas enumeradas entrarán en la primera demo.
+- La selección de sistemas para el prototipo deberá hacerse después de definir la experiencia mínima jugable.
+
+## Principales preguntas abiertas
+
+1. ¿Cuál será el nombre definitivo y el slug del repositorio?
+2. ¿Qué experiencia concreta debe demostrar la primera demo?
+3. ¿Cuál es el bucle principal de juego y cuánto dura una expedición típica?
+4. ¿Qué parte del mundo se construirá para el prototipo?
+5. ¿Qué especies y comportamientos son imprescindibles para probar la fantasía?
+6. ¿Qué sistemas se simulan realmente y cuáles se abstraen?
+7. ¿Cómo se organiza el mapa y qué información revela?
+8. ¿Cómo se implementan inventario, crafting, economía y progresión?
+9. ¿Qué límites y costes tendrá el barco modular?
+10. ¿Cómo se eligen y distribuyen los comerciantes?
+11. ¿Cómo se detectan, investigan y abandonan señales las patrullas?
+12. ¿Cómo se equilibra la progresión de vehículos?
+13. ¿Qué sistemas se excluyen explícitamente de la primera demo?
+
+## Relación con documentación futura
+
+Este brief captura el concepto existente. No reemplaza:
+- El GDD, que se redactará cuando el alcance de la demo esté suficientemente definido.
+- El mapa de sistemas, que describirá dependencias y flujos.
+- Los documentos detallados de cada sistema.
+- El registro de decisiones aceptadas.
+- El plan de prototipado y validación.
