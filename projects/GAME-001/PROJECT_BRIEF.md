@@ -231,6 +231,18 @@ Pueden investigar sin encontrar al jugador. Este puede esconderse y evitar el co
 
 No deben aparecer automáticamente como castigo por cada acción del jugador.
 
+### Información obtenida de patrullas
+
+Se propone que, después de un enfrentamiento, el jugador pueda dejar vivo a un último integrante de la patrulla y sobornarlo para obtener información sobre ubicaciones donde se ha observado fauna, como una manada o una zona de actividad.
+
+- El informante debe sobrevivir para que el intercambio sea posible.
+- La información puede ofrecer una ubicación útil para encontrar animales sin rastrearlos personalmente.
+- Dejarlo vivo tiene una consecuencia: puede alertar a sus refuerzos sobre la última posición conocida del jugador.
+- El jugador obtiene una ventaja de navegación/cacería, pero debe escapar antes de que lleguen los refuerzos.
+- No se plantea por ahora un sistema elaborado de secuestro, interrogatorio o sigilo; la interacción se mantiene sencilla y centrada en el intercambio de información.
+
+Siguen pendientes las condiciones para que haya un superviviente, el coste del soborno, la precisión y antigüedad de la información, y el tiempo de respuesta de los refuerzos.
+
 ## Alcance y límites actuales
 
 - El objetivo es una demo/prototipo, no diseñar de entrada un juego completo.
