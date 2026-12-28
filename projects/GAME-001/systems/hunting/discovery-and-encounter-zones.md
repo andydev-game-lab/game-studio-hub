@@ -132,6 +132,25 @@ La interacción debe mantenerse sencilla. No se está proponiendo por ahora un s
 
 Este canal complementa los métodos orgánicos de descubrimiento y los puntos de encuentro: permite al jugador que busca acción conseguir una dirección rápidamente, mientras que el mundo y la fauna conservan su comportamiento dinámico.
 
+## Información comprada a vendedores
+
+Las patrullas son esporádicas, por lo que no deben ser la única fuente de información rápida. El jugador también puede acudir a vendedores y pagar o entregar bienes de valor a cambio de información sobre lugares donde se haya observado fauna.
+
+- El vendedor no proporciona información gratis: exige dinero o trueque.
+- Esta vía evita el riesgo táctico de dejar vivo a un enemigo, pero consume recursos que el jugador podría necesitar para equipo, munición, combustible u otros suministros.
+- La información debe ser útil, pero no garantizar que los animales continúen exactamente en el lugar indicado.
+- El tipo de bienes aceptados, los precios y la fiabilidad de cada vendedor quedan pendientes de diseño.
+
+## Regla general: información por riesgo, compra u observación
+
+El jugador dispone de tres vías complementarias para encontrar ubicaciones de fauna:
+
+1. **Observación y rastreo:** obtiene información leyendo señales y dedicando tiempo y esfuerzo.
+2. **Compra o trueque:** paga a un vendedor con dinero o bienes.
+3. **Soborno a una patrulla:** deja vivo a un enemigo y le paga por información, asumiendo el riesgo de que alerte a sus refuerzos.
+
+La información nunca es gratuita ni automática: siempre implica un coste en tiempo/esfuerzo, recursos o exposición táctica. Ninguna vía es obligatoria; cada una permite un ritmo y un estilo de juego distinto.
+
 ## Conocimiento como recompensa opcional
 
 El conocimiento acumulado puede ayudar a:
