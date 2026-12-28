@@ -1,0 +1,148 @@
+# GAME-001 — Descubrimiento de presas y zonas de encuentro
+
+> Documento de diseño en exploración. Registra la dirección acordada, no una especificación técnica final ni un compromiso de incluir todos los sistemas en la demo.
+
+## Objetivo de diseño
+
+Permitir que el jugador encuentre fauna de dos maneras complementarias: mediante exploración, observación y rastreo, o buscando encuentros directos para disfrutar de la acción. El juego debe ofrecer profundidad opcional sin convertirse en un simulador estricto ni exigir que todos los jugadores estudien cada presa.
+
+**Principio central: el mundo ofrece oportunidades; el jugador decide cuánto quiere investigar antes de actuar.**
+
+## Dos estilos válidos de cacería
+
+### Cacería metódica
+
+El jugador invierte tiempo en comprender el entorno y preparar el encuentro. Puede:
+
+- Seguir huellas y otras señales.
+- Identificar especies, grupos y ejemplares.
+- Estudiar comportamiento y patrones de actividad.
+- Preparar equipo, arma y munición.
+- Usar rifles de cerrojo, silenciadores y disparos calculados.
+- Considerar distancia, trayectoria, ángulo y regiones anatómicas.
+- Elegir esperar, cambiar de posición o abandonar la oportunidad.
+
+La recompensa principal es información que puede traducirse en mejores decisiones y oportunidades.
+
+### Cacería arcade
+
+El jugador prioriza la acción inmediata. Puede:
+
+- Dirigirse a zonas conocidas por sus encuentros con fauna.
+- Encontrar animales sin estudiar previamente sus rastros.
+- Utilizar armas de disparo rápido, rifles de asalto o escopetas.
+- Enfrentarse directamente a los animales y resolver el encuentro mediante reflejos y potencia de fuego.
+
+Este estilo es válido y debe ser divertido. No debe recibir automáticamente el mismo conocimiento que una observación cuidadosa, pero tampoco debe ser castigado por no utilizar los sistemas profundos.
+
+## Un solo mundo para ambos estilos
+
+No se diseñan dos modos de juego aislados. Ambos estilos interactúan con las mismas especies, el mismo entorno y las mismas consecuencias generales.
+
+La diferencia está en la cantidad de información que el jugador busca y utiliza:
+
+- La acción directa puede permitir abatir una presa sin comprenderla.
+- La observación y el rastreo pueden revelar vulnerabilidades, hábitos, rutas y señales.
+- El conocimiento facilita futuras expediciones, pero no es requisito para participar en la cacería.
+
+## Zonas de actividad y puntos de encuentro
+
+Se propone combinar actividad ecológica dinámica con ubicaciones más predecibles.
+
+### Zonas de actividad
+
+Lugares donde determinadas especies tienden a aparecer por razones relacionadas con sus necesidades y el entorno:
+
+- Ríos y lagos usados para beber.
+- Claros y vegetación donde se alimentan herbívoros.
+- Áreas de descanso o refugio.
+- Corredores naturales de desplazamiento.
+- Territorios o zonas de actividad de depredadores.
+
+Estas zonas ofrecen probabilidades y patrones, no garantías. La presencia concreta de animales puede variar.
+
+### Puntos de encuentro
+
+Ubicaciones que facilitan encontrar fauna y permiten al jugador buscar acción sin realizar un rastreo prolongado. Pueden ser lugares reconocibles o conocidos por el jugador a través de exploración, mapas, rumores u observaciones previas.
+
+No todos los puntos deben tener el mismo comportamiento ni revelar siempre la misma especie.
+
+### Apariciones controladas
+
+Se permite considerar encuentros generados o activados al aproximarse el jugador, siempre que respeten las reglas de diseño del lugar y no produzcan apariciones evidentemente artificiales.
+
+Esta herramienta puede ayudar a garantizar oportunidades de acción y a controlar el ritmo de una demo. Sus reglas concretas siguen pendientes.
+
+## Simulación y rendimiento
+
+No es necesario mantener a todos los animales como entidades individuales con simulación completa en todo momento.
+
+Dirección propuesta:
+
+- Cerca del jugador: comportamiento y reacciones más detallados.
+- A distancia: simulación resumida de actividad, presencia y desplazamiento.
+- En zonas no observadas: actualización simplificada del estado del ecosistema, cuando sea necesario.
+
+La abstracción debe conservar continuidad suficiente para que el mundo no parezca arbitrario cuando el jugador regrese a un lugar.
+
+## Evidencias de presencia
+
+El jugador puede descubrir fauna por una combinación de:
+
+- Huellas.
+- Excrementos.
+- Vegetación aplastada o arrancada.
+- Ramas partidas.
+- Sonidos y llamados.
+- Movimiento de vegetación.
+- Aves u otros animales reaccionando.
+- Cadáveres, marcas de mordidas y actividad de carroñeros.
+
+Las evidencias sugieren información, pero no entregan respuestas absolutas. Una huella grande puede sugerir un animal grande sin identificar su especie. Un sonido indica actividad, pero no necesariamente la ubicación exacta.
+
+## Ejemplos de encuentros
+
+### Una manada estuvo aquí
+
+El jugador encuentra hierba aplastada, ramas partidas, excrementos y huellas profundas. Puede inferir que pasó un grupo de herbívoros grandes, pero desconoce su número exacto, especie y antigüedad precisa. Seguir las señales podría conducirlo a una zona de agua o descanso.
+
+### Algo está cerca, pero no puede verlo
+
+El jugador escucha vegetación en movimiento, ramas crujiendo y llamados. Puede detenerse, agacharse y observar, pero todavía no sabe si se trata de una presa, un depredador o varios animales.
+
+### Un cadáver cuenta una historia
+
+El jugador encuentra un cadáver con huellas de distintos tamaños, marcas de mordidas y carroñeros. Puede investigar o esperar a distancia para ver si otros animales regresan. La presencia del depredador no está garantizada.
+
+## Conocimiento como recompensa opcional
+
+El conocimiento acumulado puede ayudar a:
+
+- Reconocer rastros con mayor facilidad.
+- Estimar qué especies frecuentan una zona.
+- Comprender patrones de actividad.
+- Identificar regiones anatómicas vulnerables.
+- Reconocer ejemplares distintivos.
+- Anticipar reacciones y preparar mejores encuentros.
+
+No se debe convertir el conocimiento en una lista obligatoria de desbloqueos para poder cazar.
+
+## Principios que deben preservarse
+
+1. El juego no es un simulador estricto; debe conservar elementos arcade y acción accesible.
+2. La cacería metódica debe ofrecer profundidad real, no ser una serie de mediciones decorativas.
+3. La cacería arcade debe ser una alternativa válida, no un estilo penalizado artificialmente.
+4. Los puntos de encuentro pueden ofrecer fauna de forma predecible, pero no deben destruir la sensación de mundo vivo.
+5. Las señales ambientales ofrecen evidencias, no certezas absolutas.
+6. El conocimiento mejora las decisiones, pero no es obligatorio para disfrutar.
+7. La simulación debe abstraerse cuando sea necesario para controlar complejidad y rendimiento.
+
+## Preguntas pendientes
+
+- ¿Los puntos de encuentro tienen especies fijas, grupos variables o una selección contextual?
+- ¿Cómo se renuevan los animales en una zona después de una cacería?
+- ¿El jugador conoce los puntos de encuentro desde el mapa o debe descubrirlos?
+- ¿Qué información concreta se registra en el diario?
+- ¿Qué ventajas jugables obtiene el jugador por estudiar una especie?
+- ¿Cómo se evita que los puntos de encuentro se conviertan en granjas repetitivas de animales?
+- ¿Qué reglas mínimas se implementarán en la demo para validar ambos estilos?
