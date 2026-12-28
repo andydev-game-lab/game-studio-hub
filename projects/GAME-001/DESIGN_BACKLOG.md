@@ -44,6 +44,7 @@
 | DB-014 | Efectos de la cacería | Fauna puede evitar rutas o zonas perturbadas; cambios temporales, sin extinción literal | Escala temporal y recuperación de zonas | Captured | P2 |
 | DB-015 | Cadáveres y carroñeros | Cadáveres pueden atraer fauna y generar actividad temporal | Descomposición, duración y riesgo | Captured | P2 |
 | DB-038 | Estilos de cacería y puntos de actividad | Un mismo mundo admite cacería metódica y arcade. Las zonas de actividad y algunos puntos de encuentro facilitan encontrar fauna; el jugador puede rastrear y estudiar o buscar acción directa. El conocimiento es una recompensa opcional, no un requisito para abatir animales. | Reglas de aparición, frecuencia, consistencia de encuentros, ventajas del conocimiento y equilibrio entre estilos | Exploring | P0 |
+| DB-039 | Información humana sobre fauna | Un superviviente de una patrulla puede ser sobornado para revelar una ubicación conocida de fauna. Dejarlo vivo implica que podrá alertar a sus refuerzos sobre la última posición conocida del jugador, creando una necesidad de escapar. | Condiciones para que exista un superviviente, coste del soborno, fiabilidad/antigüedad de la información, ventana de alerta y comportamiento de los refuerzos | Exploring | P1 |
 
 ## Supervivencia, campamentos y fabricación
 
@@ -74,7 +75,7 @@
 | DB-028 | Comerciantes fijos | Ubicaciones permanentes y especialidades con inventario rotatorio | Economía, abastecimiento, precios y descubrimiento | Captured | P2 |
 | DB-029 | Comerciantes itinerantes | Apariciones ocasionales y artículos raros/especializados | Frecuencia, señales y reglas de aparición | Captured | P3 |
 | DB-030 | Hallazgos únicos | Armas y vehículos pueden encontrarse en el mundo | Diseño de recompensas y equilibrio | Captured | P2 |
-| DB-031 | Patrullas humanas | Encuentros raros, hostiles y de origen ambiguo | Composición, frecuencia y reglas de aparición | Captured | P2 |
+| DB-031 | Patrullas humanas | Encuentros raros, hostiles y de origen ambiguo; un superviviente puede ser fuente de información sobre fauna a cambio de un soborno, con riesgo de alerta a refuerzos | Composición, frecuencia, negociación, fiabilidad de información y respuesta de refuerzos | Exploring | P1 |
 | DB-032 | Sistema de señales | Disparos, vehículos, fogatas, humo, construcción y explosiones pueden atraer investigación | Propagación, percepción, clima, terreno y ruido ambiental | Exploring | P1 |
 | DB-033 | Interacción patrullas-fauna | Patrullas pueden disparar a animales, alterar manadas o atraer depredadores | Reglas y consecuencias sistémicas | Captured | P2 |
 
