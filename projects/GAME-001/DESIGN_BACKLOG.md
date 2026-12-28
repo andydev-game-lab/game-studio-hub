@@ -36,7 +36,7 @@
 | ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
 |---|---|---|---|---|---|
 | DB-008 | Ecosistema | Manadas, territorios, migraciones, alimentación, descanso y relaciones entre especies | Modelo ecológico mínimo y reglas de simulación | Exploring | P0 |
-| DB-009 | Rastreo | Huellas, excrementos, vegetación dañada, sonidos y cadáveres; evidencias que sugieren información sin revelar respuestas exactas | Lectura, fiabilidad, degradación por clima y UX | Exploring | P1 |
+| DB-009 | Rastreo | Huellas, excrementos, vegetación dañada, sonidos y cadáveres; evidencias que sugieren información sin revelar respuestas exactas. La descripción que recibe el jugador mejora conforme el personaje acumula conocimiento observado y registrado en el diario; al principio comunica rasgos evidentes y después puede relacionar pistas con especies, patrones o experiencias conocidas. | Lectura, fiabilidad, degradación por clima, UX y cómo se representa el conocimiento aprendido sin convertirlo en un nivel numérico | Exploring | P1 |
 | DB-010 | Daño anatómico | Consecuencias físicas sin barras de vida ni daño numérico | Anatomía por especie, tejidos, armas, munición y feedback | Defined | P1 |
 | DB-011 | Memoria individual | Memoria básica para todos; seguimiento profundo selectivo; lesiones y conducta persistentes; sin venganza | Criterios exactos, duración, persistencia y rendimiento | Defined | P1 |
 | DB-012 | Diario del explorador | Registro automático, dibujos, mapas, notas subjetivas e hipótesis imperfectas | Interfaz, organización, correcciones y progresión del conocimiento | Captured | P1 |
@@ -45,6 +45,8 @@
 | DB-015 | Cadáveres y carroñeros | Cadáveres pueden atraer fauna y generar actividad temporal | Descomposición, duración y riesgo | Captured | P2 |
 | DB-038 | Estilos de cacería y puntos de actividad | Un mismo mundo admite cacería metódica y arcade. Las zonas de actividad y algunos puntos de encuentro facilitan encontrar fauna; el jugador puede rastrear y estudiar o buscar acción directa. El conocimiento es una recompensa opcional, no un requisito para abatir animales. | Reglas de aparición, frecuencia, consistencia de encuentros, ventajas del conocimiento y equilibrio entre estilos | Exploring | P0 |
 | DB-039 | Información sobre fauna: riesgo, compra u observación | El jugador puede obtener ubicaciones mediante tres vías: observar y rastrear; pagar o intercambiar algo con vendedores; o sobornar a un superviviente de patrulla, asumiendo el riesgo de que alerte a sus refuerzos. Los vendedores pueden ofrecer rumores generales baratos, avistamientos más precisos o información rara y costosa según su perfil y fuentes. | Costes y bienes aceptados, perfiles y fuentes de vendedores, fiabilidad/antigüedad de datos, condiciones del soborno, ventana de alerta y respuesta de refuerzos | Exploring | P1 |
+
+| DB-040 | Conocimiento progresivo al interpretar rastros | La descripción de una pista depende de lo que el personaje ya conoce por observación y registros del diario. Al inicio comunica únicamente lo evidente; con experiencia documentada puede relacionar nuevas pistas con especies, comportamientos o rastros conocidos. No depende de un nivel numérico ni entrega certezas que el personaje no haya aprendido. | Qué conocimientos se registran, cómo se relacionan las observaciones, cómo se evita confundir individuos/especies y cómo se comunica la incertidumbre | Exploring | P1 |
 
 ## Supervivencia, campamentos y fabricación
 
