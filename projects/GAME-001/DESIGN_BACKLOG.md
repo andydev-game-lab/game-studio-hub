@@ -36,13 +36,14 @@
 | ID | Tema | Ideas ya capturadas | Falta profundizar | Estado | Prioridad |
 |---|---|---|---|---|---|
 | DB-008 | Ecosistema | Manadas, territorios, migraciones, alimentación, descanso y relaciones entre especies | Modelo ecológico mínimo y reglas de simulación | Exploring | P0 |
-| DB-009 | Rastreo | Huellas, excrementos, vegetación dañada, sonidos y cadáveres | Lectura, fiabilidad, degradación por clima y UX | Captured | P1 |
+| DB-009 | Rastreo | Huellas, excrementos, vegetación dañada, sonidos y cadáveres; evidencias que sugieren información sin revelar respuestas exactas | Lectura, fiabilidad, degradación por clima y UX | Exploring | P1 |
 | DB-010 | Daño anatómico | Consecuencias físicas sin barras de vida ni daño numérico | Anatomía por especie, tejidos, armas, munición y feedback | Defined | P1 |
 | DB-011 | Memoria individual | Memoria básica para todos; seguimiento profundo selectivo; lesiones y conducta persistentes; sin venganza | Criterios exactos, duración, persistencia y rendimiento | Defined | P1 |
 | DB-012 | Diario del explorador | Registro automático, dibujos, mapas, notas subjetivas e hipótesis imperfectas | Interfaz, organización, correcciones y progresión del conocimiento | Captured | P1 |
 | DB-013 | Ejemplares distintivos | Cicatrices, cuernos rotos, tamaño, edad y rasgos territoriales | Frecuencia, reconocimiento y variedad visual | Captured | P2 |
-| DB-014 | Efectos de la cacería | Fauna puede evitar rutas o zonas perturbadas; sin extinción literal | Escala temporal y recuperación de zonas | Captured | P2 |
+| DB-014 | Efectos de la cacería | Fauna puede evitar rutas o zonas perturbadas; cambios temporales, sin extinción literal | Escala temporal y recuperación de zonas | Captured | P2 |
 | DB-015 | Cadáveres y carroñeros | Cadáveres pueden atraer fauna y generar actividad temporal | Descomposición, duración y riesgo | Captured | P2 |
+| DB-038 | Estilos de cacería y puntos de actividad | Un mismo mundo admite cacería metódica y arcade. Las zonas de actividad y algunos puntos de encuentro facilitan encontrar fauna; el jugador puede rastrear y estudiar o buscar acción directa. El conocimiento es una recompensa opcional, no un requisito para abatir animales. | Reglas de aparición, frecuencia, consistencia de encuentros, ventajas del conocimiento y equilibrio entre estilos | Exploring | P0 |
 
 ## Supervivencia, campamentos y fabricación
 
@@ -88,10 +89,10 @@
 
 ## Próximos temas recomendados
 
-1. Definir el bucle principal y la experiencia mínima de la demo.
-2. Diseñar el mapa: qué representa, cómo se descubre y qué información conoce el protagonista.
-3. Definir el diario como interfaz y sistema de conocimiento.
-4. Elegir qué vehículos y qué parte de la progresión entran en el primer prototipo.
+1. Definir cómo se distribuyen y aparecen los animales en zonas de actividad y puntos de encuentro.
+2. Diseñar cómo el jugador obtiene y aprovecha conocimiento sobre especies y ejemplares.
+3. Definir el bucle principal y la experiencia mínima de la demo.
+4. Diseñar el mapa: qué representa, cómo se descubre y qué información conoce el protagonista.
 5. Delimitar un ecosistema pequeño pero convincente para validar fauna, rastreo y cacería.
 
 ## Regla de mantenimiento
