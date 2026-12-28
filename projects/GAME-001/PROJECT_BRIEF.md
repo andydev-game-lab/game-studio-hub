@@ -19,18 +19,39 @@ Una persona común, cansada de su rutina en una gran ciudad, descubre en interne
 
 La explicación del misterio no debe quedar resuelta de forma definitiva. El mundo contiene pistas ambientales que permiten distintas interpretaciones.
 
+## Gancho principal
+
+**Cacería profunda en un mundo vivo: rastreas, observas, interpretas y cazas por entender, no solo por disparar.**
+
+Esta frase expresa el centro de la experiencia: la cacería es la actividad principal del jugador, mientras que el mundo vivo y la simulación sistémica le dan profundidad, contexto y consecuencias.
+
 ## Fantasía del jugador
 
-Ser un explorador independiente en un territorio inmenso y peligroso, donde la cacería es una actividad de observación, preparación y lectura del entorno, no simplemente disparar a objetivos. El jugador construye su propia historia a través de expediciones, encuentros con fauna, descubrimientos y decisiones logísticas.
+Ser un cazador-explorador independiente que prepara expediciones, localiza animales, interpreta rastros y comportamientos, decide cómo aproximarse y cuándo actuar. La satisfacción principal proviene de comprender a la presa y su entorno, no simplemente de acertar un disparo. El jugador construye su propia historia a través de cacerías, encuentros, descubrimientos y decisiones logísticas.
+
+## Bucle principal — hipótesis de trabajo
+
+Este ciclo es una primera síntesis para orientar el diseño; todavía no constituye una especificación cerrada:
+
+1. **Preparar:** revisar equipo, munición, suministros y medio de transporte según la expedición.
+2. **Elegir objetivo y zona:** decidir qué animal o actividad rastrear y dónde buscar.
+3. **Localizar:** explorar el terreno y encontrar señales como huellas, sonidos, excrementos o vegetación alterada.
+4. **Interpretar:** estimar especie, dirección, tamaño del grupo, estado y posibles riesgos a partir de indicios incompletos.
+5. **Aproximarse y decidir:** observar, esperar, seguir, cambiar de posición, abandonar o intentar la cacería.
+6. **Actuar y evaluar:** si se caza, observar el resultado físico y conductual; si no, la expedición también puede producir conocimiento.
+7. **Aprovechar y registrar:** recuperar recursos cuando corresponda y añadir observaciones al diario.
+8. **Regresar o continuar:** volver al campamento, comerciante o vehículo para reabastecerse, mantener el equipo y planear la siguiente salida.
+
+No todas las expediciones tienen que recorrer todos los pasos ni terminar con una presa abatida.
 
 ## Pilares provisionales
 
-1. **Exploración libre:** el mundo no se divide en niveles cerrados ni depende de una campaña que dicte cada actividad.
-2. **Fauna como animales:** los dinosaurios forman parte de ecosistemas y no son jefes colocados para el jugador.
-3. **Cacería basada en observación:** rastros, anatomía, comportamiento y condiciones del entorno importan.
-4. **Preparación y logística:** equipo, vehículos, combustible, carga, campamentos y embarcaciones habilitan expediciones.
-5. **Misterio ambiental:** instalaciones, ruinas y señales sugieren explicaciones sin confirmar una única verdad.
-6. **Historias emergentes:** el mundo y sus sistemas deben producir experiencias memorables sin depender de misiones tradicionales.
+1. **Cacería como actividad central:** rastrear, observar, interpretar, preparar y tomar decisiones de caza es el núcleo de la experiencia.
+2. **Mundo vivo:** la fauna se comporta como parte de ecosistemas y no como objetivos esperando al jugador.
+3. **Simulación sistémica:** comportamiento, anatomía, clima, terreno, ruido, recursos y logística se relacionan y producen consecuencias.
+4. **Libertad de expedición:** el jugador decide qué buscar, dónde ir, cuánto prepararse y cuándo retirarse.
+5. **Preparación y logística:** equipo, vehículos, combustible, carga, campamentos y embarcaciones habilitan y condicionan las expediciones.
+6. **Historias emergentes y misterio ambiental:** los sistemas y las pistas del mundo generan experiencias memorables sin depender de una campaña que dicte cada actividad ni resolver completamente el misterio.
 
 ## Premisa y apertura
 
