@@ -297,3 +297,20 @@ Este brief captura el concepto existente. No reemplaza:
 - Los documentos detallados de cada sistema.
 - El registro de decisiones aceptadas.
 - El plan de prototipado y validación.
+
+
+## Filosofía de objetivos y progresión
+
+GAME-001 no tiene una campaña principal ni una línea de misiones que dicte qué debe hacer el jugador. La experiencia se construye alrededor de la libertad de explorar y de los objetivos que cada persona decide perseguir. El mundo no presenta una lista permanente de tareas, flechas ni instrucciones que conviertan la aventura en una secuencia obligatoria.
+
+**Principio central: GAME-001 está diseñado para que explorar sea el motor; la cacería es parte de la experiencia, no una obligación.**
+
+Se distinguen tres fuentes de objetivos:
+
+1. **Objetivos personales:** metas que el jugador se plantea por iniciativa propia, como construir un campamento, recorrer una isla en jeep, fotografiar especies, seguir una manada, conseguir una embarcación o investigar un lugar que encontró.
+2. **Encargos opcionales:** comerciantes u otros NPC pueden proponer actividades concretas, como fotografiar un dinosaurio o una manada, conseguir una muestra o localizar rastros. Pueden ofrecer dinero, materiales u objetos, pero aceptarlos, ignorarlos o abandonarlos nunca debe bloquear la progresión ni el acceso a la experiencia principal.
+3. **Descubrimientos por curiosidad:** lugares, especies, comportamientos, estructuras y acontecimientos que el jugador encuentra sin que nadie se los haya encargado. El valor puede estar en el hallazgo, el registro en el diario o las nuevas posibilidades que abre, sin que todo descubrimiento tenga que convertirse en una recompensa cuantificable.
+
+No hay campaña, objetivos principales, lista obligatoria de misiones ni un objetivo final que marque el cierre de la aventura. Los encargos opcionales no deben convertirse en una campaña disfrazada ni dominar la interfaz. El jugador puede ignorarlos y continuar explorando, cazando, construyendo, fotografiando o simplemente recorriendo el mundo.
+
+La exploración debe tener valor por sí misma. No todo paisaje, cueva, especie o hallazgo necesita entregar dinero, puntos, experiencia o un logro. El mundo debe ofrecer motivos para moverse y descubrir, pero sin ordenar al jugador cómo ni cuándo hacerlo.
