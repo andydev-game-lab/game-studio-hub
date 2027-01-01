@@ -41,6 +41,23 @@ La selección será combinada. Un individuo puede adquirir relevancia por:
 
 La relevancia no dependerá exclusivamente de disparar repetidamente. Observar a un individuo territorial o seguirlo durante una expedición también puede justificar seguimiento.
 
+La promoción puede activarse por la intensidad del encuentro, no por una ubicación fija ni por una condición de jefe. Entre los posibles factores están:
+
+- Un enfrentamiento o persecución prolongados.
+- Daño considerable sufrido por el ejemplar, aunque consiga escapar.
+- Daño considerable causado al jugador, que lo obliga a retirarse o escapar.
+- Una combinación de duración, peligro, daño y tensión que convierta el encuentro en un acontecimiento excepcional.
+
+Estos factores son criterios de relevancia, no umbrales numéricos cerrados. El encuentro puede ser memorable aunque ninguna de las partes muera o resulte vencedora. La memoria profunda no se limita a ejemplares atacados: siguen siendo válidas otras vías de relevancia descritas arriba.
+
+### Registro diegético de un encuentro memorable
+
+Cuando termina el momento de peligro —porque el animal se aleja o porque el jugador consigue escapar—, el protagonista registra automáticamente el episodio en su diario como un **encuentro memorable**. El juego no muestra un aviso de sistema ni informa directamente que el ejemplar fue promovido a memoria persistente.
+
+La anotación funciona como señal narrativa para el jugador: el protagonista reconoce que ese encuentro fue excepcional y que vale la pena recordarlo. La entrada puede describir lo ocurrido y las observaciones concretas, sin revelar información que el personaje no pudo conocer. El registro no debe interrumpir la acción mientras el peligro sigue activo.
+
+La etiqueta interna de persistencia y la anotación del diario están relacionadas, pero no son lo mismo: el diario expresa la experiencia del protagonista; el sistema conserva los datos necesarios para que el individuo pueda reaparecer y mantener continuidad.
+
 Los criterios, umbrales y reglas de promoción siguen pendientes.
 
 ## 4. Memoria física
@@ -106,7 +123,9 @@ Un individuo herido puede tener dificultades para seguir a su grupo. Las reaccio
 
 Se plantea simulación detallada cerca del jugador y resumida a distancia. Los acontecimientos importantes de ejemplares relevantes deben persistir entre sesiones.
 
-Quedan por definir límites de individuos persistentes, almacenamiento, actualización a distancia, recuperación de lesiones y atenuación de recuerdos.
+Un individuo con memoria profunda no queda anclado a una coordenada ni a un punto de aparición predeterminado. Puede volver a encontrarse de forma esporádica en alguna zona compatible de su hábitat, de acuerdo con los desplazamientos y la lógica ecológica del mundo. El sistema conserva su identidad, estado y recuerdos relevantes, pero no necesita mantenerlo completamente simulado en todo momento. Cuando está fuera del área de simulación detallada, puede representarse mediante estado resumido y actualizarse de forma abstracta; al volver a entrar en el área activa, debe recuperar una continuidad coherente. Su reaparición no debe ser un teletransporte visible ni una aparición forzada para provocar un encuentro.
+
+Quedan por definir límites de individuos persistentes, almacenamiento, reglas de actualización a distancia, recuperación de lesiones, atenuación de recuerdos y criterios concretos para seleccionar zonas válidas de reaparición.
 
 ## 10. Ejemplos
 
