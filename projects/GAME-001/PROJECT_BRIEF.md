@@ -314,3 +314,30 @@ Se distinguen tres fuentes de objetivos:
 No hay campaña, objetivos principales, lista obligatoria de misiones ni un objetivo final que marque el cierre de la aventura. Los encargos opcionales no deben convertirse en una campaña disfrazada ni dominar la interfaz. El jugador puede ignorarlos y continuar explorando, cazando, construyendo, fotografiando o simplemente recorriendo el mundo.
 
 La exploración debe tener valor por sí misma. No todo paisaje, cueva, especie o hallazgo necesita entregar dinero, puntos, experiencia o un logro. El mundo debe ofrecer motivos para moverse y descubrir, pero sin ordenar al jugador cómo ni cuándo hacerlo.
+
+
+## Misterio ambiental y primeros indicios de la isla
+
+La dirección narrativa preferida es **realista y centrada en la intervención humana**, no sobrenatural. No se busca recurrir a dimensiones alternas, portales ni explicaciones mágicas. La historia de la isla debe construirse mediante evidencias dispersas que permitan al jugador formular teorías, sin que necesariamente exista una explicación única, completa y explícitamente confirmada.
+
+La posible explicación de la presencia de fauna prehistórica sigue abierta. Se consideran, sin decidir todavía, factores naturales propios de un territorio remoto, intervención humana mediante investigación genética u otras actividades, o una combinación de ambos. No se ha aprobado una explicación canónica.
+
+### Evidencias y vestigios narrativos
+
+Se quieren combinar distintos tipos de hallazgos:
+- Fotografías de equipos de trabajo, especímenes, instalaciones o expediciones.
+- Equipamiento científico, incluyendo como posibilidad cámaras de incubación o tecnología relacionada con investigación genética.
+- Documentos, registros y fragmentos de información.
+
+Pueden aparecer nombres de organizaciones, sellos, iniciales, números de archivo y referencias vagas a ubicaciones o instalaciones. Se prefiere no utilizar fechas explícitas que fijen una cronología cerrada. La pertenencia de los hallazgos a organizaciones diferentes puede sugerirse y, en ocasiones, hacerse algo más explícita mediante sus identificadores, sin explicar necesariamente todas sus relaciones.
+
+Los vestigios pueden corresponder a organizaciones, grupos o periodos distintos. Algunas pistas podrán conectarse y otras podrán contradecirse o quedar incompletas. El objetivo es que el jugador reconstruya posibles historias a partir de lo que encuentra, no que siga una campaña ni reciba una explicación definitiva.
+
+### Primer contacto humano con la flora
+
+Como hipótesis narrativa inicial, antes de observar un dinosaurio de forma evidente, los primeros humanos o científicos que llegaron a la isla habrían notado que la flora era distinta a la conocida. La presencia de plantas con características prehistóricas habría motivado estudios botánicos y ecológicos y el establecimiento de un primer campamento de investigación.
+
+Durante la permanencia y el trabajo de campo, los exploradores habrían encontrado posteriormente fauna inusual y, con el tiempo, un dinosaurio de manera inequívoca. Esta secuencia se inspira en la idea de descubrir primero señales vegetales de un ecosistema antiguo, antes del primer encuentro evidente con grandes animales prehistóricos.
+
+Esta secuencia es una **hipótesis conceptual en desarrollo**, no una cronología definitiva ni una escena ya diseñada. Quedan pendientes la apariencia de la flora, el lugar del primer hallazgo, la reacción de los investigadores y cómo se comunica esa evidencia al jugador.
+
