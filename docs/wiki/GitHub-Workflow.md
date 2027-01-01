@@ -26,5 +26,12 @@ Crear un milestone por gate o entrega verificable. No asignar fechas arbitrarias
 ## Labels
 Convención compartida: type:*, phase:*, priority:*, status:* y risk:*. Mantener el mismo vocabulario entre repositorios.
 
+## Sincronización automática de Wiki
+El workflow `.github/workflows/sync-studio-wiki.yml` publica los Markdown de `docs/wiki/` en el repositorio Wiki cuando hay cambios en `main`, y también permite ejecución manual.
+
+Requisito de configuración: crear un secret de repositorio llamado `WIKI_PUSH_TOKEN` en Settings → Secrets and variables → Actions. Debe ser un fine-grained personal access token con acceso al repositorio `game-studio-hub.wiki` y permiso Contents: Read and write. No guardar el token en archivos, commits ni conversaciones.
+
+Hasta que ese secret exista, el workflow no podrá publicar. Tras configurarlo, ejecutar el workflow manualmente una vez y comprobar que el commit aparece en la Wiki.
+
 ## Verificación
 La documentación de un campo, vista, milestone o label no demuestra que el recurso exista. Confirmar en GitHub su creación, su alcance de organización y los repositorios vinculados antes de declararlo operativo.
