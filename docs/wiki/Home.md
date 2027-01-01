@@ -3,17 +3,24 @@
 Bienvenido al centro de planificación del estudio. Esta Wiki es la puerta de entrada; los documentos de cada repositorio siguen siendo la fuente de verdad.
 
 ## Navegación
-- [Método de planificación](Studio-Methodology.md)
+- [Metodología del estudio](Studio-Methodology.md)
 - [Directorio de proyectos](Project-Directory.md)
+- [Flujo de planificación](Planning-Workflow.md)
 - [Flujo de trabajo en GitHub](GitHub-Workflow.md)
 - [Política de decisiones](Decision-Policy.md)
+- [Plantillas y estructura](Templates.md)
 
 ## Proyectos activos
 - [GAME-001 — Cacería de dinosaurios](../../projects/GAME-001/PROJECT_BRIEF.md)
 
+## Modelo operativo
+- [Estructura compartida para múltiples juegos](../PROJECT_OPERATING_MODEL.md)
+- [Sistema de planificación](../PLANNING_SYSTEM.md)
+- [Registro del portafolio](../../PROJECT_REGISTRY.md)
+
 ## Reglas rápidas
-1. Cada juego tiene su propio repositorio y backlog.
-2. Las ideas no son decisiones hasta que se registran como tales.
-3. Las preguntas deben cerrar una decisión, dependencia o riesgo.
+1. Cada juego tiene un ID estable, su propia identidad y un backlog separado.
+2. El Project de organización ofrece seguimiento transversal; no sustituye los documentos canónicos.
+3. Las ideas no son decisiones hasta que se registran como tales.
 4. Los Issues representan trabajo accionable, no cada idea.
 5. Las etapas se cierran con criterios verificables.
