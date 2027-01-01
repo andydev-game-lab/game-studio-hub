@@ -177,7 +177,7 @@ El diario registra automáticamente aquello que el protagonista observa durante 
 - Materiales, lugares, estructuras y misterios.
 - Recorridos y acontecimientos importantes de expediciones.
 
-El diario tiene personalidad: puede incluir notas subjetivas, dibujos, mapas, hipótesis y errores. No es una enciclopedia omnisciente. El conocimiento del protagonista puede ser incompleto o incorrecto y corregirse con nuevas observaciones. El conocimiento del jugador y el del protagonista no siempre coinciden.
+El diario es la bitácora personal del protagonista, el personaje que controla el jugador. Escribe sobre lo que vivió, observó y sintió; no es una guía técnica ni una enciclopedia omnisciente. Su voz puede expresar miedo, frustración, alivio, orgullo, curiosidad o incertidumbre. Las anotaciones se limitan a lo que el protagonista pudo percibir o deducir, por lo que pueden contener hipótesis, dudas, errores de identificación y correcciones posteriores. En encuentros memorables, la entrada aparece una vez que termina el peligro y transmite la experiencia personal del personaje, sin revelar estadísticas ocultas ni informar directamente sobre etiquetas internas del sistema.
 
 ## Campamentos
 

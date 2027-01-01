@@ -108,6 +108,27 @@ No es una enciclopedia omnisciente. Puede contener hipótesis, dudas y errores d
 
 El diario tiene personalidad mediante notas subjetivas, dibujos, mapas y comentarios de expedición. El conocimiento del jugador y el del protagonista pueden diferir.
 
+### Voz y tono del diario
+
+El diario es la bitácora personal del protagonista: el personaje que el jugador controla escribe sobre lo que vivió, observó y sintió. No es una guía técnica, una enciclopedia ni una interfaz que explique estadísticas ocultas. Las entradas pueden expresar miedo, frustración, alivio, orgullo, curiosidad o incertidumbre, según la experiencia.
+
+El texto debe limitarse a lo que el protagonista pudo percibir o deducir. Puede equivocarse, exagerar por emoción, dudar de una identificación o no saber qué ocurrió con el animal después de escapar. La entrada de un encuentro memorable debe sentirse como una anotación personal posterior al peligro, no como un mensaje de sistema.
+
+Los siguientes textos son **ejemplos de tono**, no diálogos ni eventos canónicos:
+
+**El animal escapa herido**
+
+> «Le di en la pata, pero eso no lo detuvo. Siguió avanzando entre los árboles como si el dolor no significara nada. Después de todo el tiempo que pasé intentando mantenerlo a distancia, terminó desapareciendo entre la vegetación. No sé si volverá a caminar bien. Lo que sí sé es que no quiero encontrarme con él de cerca otra vez».
+
+**El jugador tiene que escapar**
+
+> «No recuerdo haber corrido tan rápido en mi vida. Ese Carnotaurus me acorraló contra las rocas y apenas tuve espacio para pasar. Creo que le hice daño, pero no lo suficiente para detenerlo. Tuve que dejar atrás parte del equipo. Por ahora me basta con seguir respirando».
+
+**Un encuentro largo termina sin vencedor claro**
+
+> «Llevábamos un buen rato rodeándonos. Cada vez que intentaba acercarme, levantaba la cabeza y cargaba unos pasos; cada vez que retrocedía, volvía a vigilarme. Al final se internó en el bosque y yo no lo seguí. No conseguí nada, salvo aprender que ese lugar no era mío».
+
+
 ## 8. Relación con el ecosistema
 
 La memoria individual complementa, pero no sustituye:
