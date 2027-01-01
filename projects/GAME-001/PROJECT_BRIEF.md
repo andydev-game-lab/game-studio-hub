@@ -1,6 +1,6 @@
 # GAME-001 — Cacería de dinosaurios
 
-> **Documento de captura del concepto.** No es el GDD definitivo. Consolida las ideas conversadas hasta el 27 de diciembre de 2026 para evitar perder contexto mientras el diseño sigue evolucionando.
+> **Documento de captura del concepto.** No es el GDD definitivo. Consolida las ideas conversadas hasta el 1 de enero de 2027 para evitar perder contexto mientras el diseño sigue evolucionando.
 
 ## Estado
 
@@ -21,13 +21,13 @@ La explicación del misterio no debe quedar resuelta de forma definitiva. El mun
 
 ## Gancho principal
 
-**Cacería profunda en un mundo vivo: rastreas, observas, interpretas y cazas por entender, no solo por disparar.**
+**Explorar para entender, cazar para avanzar.**
 
-Esta frase expresa el centro de la experiencia: la cacería es la actividad principal del jugador, mientras que el mundo vivo y la simulación sistémica le dan profundidad, contexto y consecuencias.
+Esta es la frase rectora de trabajo expresada y aceptada por el usuario. El centro de GAME-001 es la relación recíproca entre exploración y cacería: explorar permite comprender el territorio, la fauna y sus amenazas, encontrar oportunidades y prepararse; cazar puede proporcionar recursos y oportunidades de progresión para mejorar equipo, armas y transporte, lo que facilita llegar a lugares más lejanos o peligrosos. La cacería no es un minijuego aislado de la exploración, ni explorar es solo desplazarse entre objetivos de caza.
 
 ## Fantasía del jugador
 
-Ser un cazador-explorador independiente que prepara expediciones, localiza animales, interpreta rastros y comportamientos, decide cómo aproximarse y cuándo actuar. La satisfacción principal proviene de comprender a la presa y su entorno, no simplemente de acertar un disparo. El jugador construye su propia historia a través de cacerías, encuentros, descubrimientos y decisiones logísticas.
+Ser un explorador y cazador independiente que se adentra en un territorio desconocido, aprende cómo funciona y decide hasta dónde aventurarse. Observa y comprende el comportamiento de los dinosaurios, interpreta rastros y amenazas, prepara expediciones y decide cuándo cazar, evitar un peligro o retirarse. La exploración abre conocimiento, rutas y oportunidades; la cacería aporta medios para progresar y afrontar expediciones más exigentes. El jugador construye su propia historia a través de encuentros, descubrimientos, cacerías y decisiones logísticas.
 
 ## Bucle principal — hipótesis de trabajo
 
@@ -46,12 +46,12 @@ No todas las expediciones tienen que recorrer todos los pasos ni terminar con un
 
 ## Pilares provisionales
 
-1. **Cacería como actividad central:** rastrear, observar, interpretar, preparar y tomar decisiones de caza es el núcleo de la experiencia.
-2. **Mundo vivo:** la fauna se comporta como parte de ecosistemas y no como objetivos esperando al jugador.
-3. **Simulación sistémica:** comportamiento, anatomía, clima, terreno, ruido, recursos y logística se relacionan y producen consecuencias.
-4. **Libertad de expedición:** el jugador decide qué buscar, dónde ir, cuánto prepararse y cuándo retirarse.
-5. **Preparación y logística:** equipo, vehículos, combustible, carga, campamentos y embarcaciones habilitan y condicionan las expediciones.
-6. **Historias emergentes y misterio ambiental:** los sistemas y las pistas del mundo generan experiencias memorables sin depender de una campaña que dicte cada actividad ni resolver completamente el misterio.
+1. **Exploración y cacería interdependientes:** comprender y recorrer el mundo mejora las decisiones de caza; cazar y obtener recursos facilita prepararse y alcanzar nuevas oportunidades de exploración. Ninguna de las dos actividades debe sentirse como un sistema accesorio.
+2. **Comprender un mundo vivo:** dinosaurios y demás fauna tienen comportamientos propios; observar, rastrear e interpretar sus señales permite entender sus hábitos, riesgos y relaciones con el entorno.
+3. **Amenazas humanas persistentes y legibles:** las patrullas son una amenaza organizada que también evoluciona con la progresión del jugador. Deben conservar relevancia sin volver inútiles las mejoras del jugador ni imponer una desventaja insuperable.
+4. **Libertad de expedición:** el jugador decide qué investigar, dónde ir, qué cazar, cuánto prepararse y cuándo retirarse, sin una campaña obligatoria que dicte cada actividad.
+5. **Preparación y logística con consecuencias:** equipo, armas, vehículos, combustible, carga, campamentos y embarcaciones condicionan qué expediciones son viables y cómo se afrontan.
+6. **Historias emergentes y misterio ambiental:** los sistemas, encuentros y pistas generan experiencias memorables sin depender de una campaña lineal ni resolver completamente el misterio.
 
 ## Premisa y apertura
 
@@ -231,6 +231,14 @@ Pueden investigar sin encontrar al jugador. Este puede esconderse y evitar el co
 
 No deben aparecer automáticamente como castigo por cada acción del jugador.
 
+### Equilibrio y progresión de las patrullas
+
+El usuario ha establecido como requisito de diseño que las patrullas mejoren a la par que el jugador para conservar una amenaza relevante durante toda la progresión. Los ejemplos conversados ilustran escalones de equipamiento: al inicio, el jugador puede tener un rifle viejo frente a patrullas con pistolas; más adelante, el jugador desbloquea un rifle de asalto mientras las patrullas utilizan fusiles; en etapas avanzadas, el jugador puede conseguir un rifle de precisión mientras las patrullas disponen de vehículos como un Jeep con ametralladora. Son ejemplos de la intención de balance, no un catálogo aprobado.
+
+La intención no es igualar literalmente el equipo ni las estadísticas. Las patrullas suelen ser más numerosas, por lo que su número, coordinación, armamento, movilidad y control del terreno forman parte de su amenaza. El jugador debe conservar opciones reales para responder mediante preparación, conocimiento, equipo, posicionamiento, evasión o combate. Las mejoras del jugador deben seguir siendo valiosas y perceptibles: la evolución de las patrullas no debe anularlas mediante un escalado arbitrario.
+
+Quedan por definir el modelo de evolución de las patrullas, sus disparadores, escalones, composición, capacidades y criterios medibles de equilibrio. No se establece todavía si su progresión depende del tiempo, la región, los hitos del jugador, la actividad de las organizaciones o una combinación.
+
 ### Información obtenida de patrullas
 
 Se propone que, después de un enfrentamiento, el jugador pueda dejar vivo a un último integrante de la patrulla y sobornarlo para obtener información sobre ubicaciones donde se ha observado fauna, como una manada o una zona de actividad.
@@ -301,9 +309,11 @@ Este brief captura el concepto existente. No reemplaza:
 
 ## Filosofía de objetivos y progresión
 
-GAME-001 no tiene una campaña principal ni una línea de misiones que dicte qué debe hacer el jugador. La experiencia se construye alrededor de la libertad de explorar y de los objetivos que cada persona decide perseguir. El mundo no presenta una lista permanente de tareas, flechas ni instrucciones que conviertan la aventura en una secuencia obligatoria.
+GAME-001 no tiene una campaña principal ni una línea de misiones que dicte qué debe hacer el jugador. La experiencia se construye alrededor de la libertad de explorar y cazar, descubrir el territorio y perseguir objetivos propios. El mundo no presenta una lista permanente de tareas, flechas ni instrucciones que conviertan la aventura en una secuencia obligatoria.
 
-**Principio central: GAME-001 está diseñado para que explorar sea el motor; la cacería es parte de la experiencia, no una obligación.**
+**Principio rector de trabajo: «Explorar para entender, cazar para avanzar».** La exploración y la cacería se refuerzan mutuamente. Explorar permite comprender el territorio, localizar oportunidades, interpretar el comportamiento de la fauna y reconocer amenazas como las patrullas. Cazar puede proporcionar recursos y medios para mejorar armas, equipo y vehículos, haciendo más viables expediciones posteriores y el acceso a lugares más exigentes.
+
+El jugador puede dedicar una salida principalmente a explorar o principalmente a cazar, pero especializarse exclusivamente en una de las dos actividades debe implicar dificultades o menor eficiencia a largo plazo. No se pretende imponer una secuencia rígida ni bloquear artificialmente el mundo: se busca que ambas actividades tengan valor y que progresar en una ayude a progresar en la otra.
 
 Se distinguen tres fuentes de objetivos:
 
