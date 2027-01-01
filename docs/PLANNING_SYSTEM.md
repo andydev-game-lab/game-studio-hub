@@ -119,12 +119,12 @@ El cuerpo debe incluir:
 ### Projects
 Usar un GitHub Project por portafolio o por juego cuando el volumen lo justifique. Campos recomendados:
 - Status: Backlog, Ready, In progress, In review, Blocked, Done.
-- Project: GAME-001, GAME-002, etc.
-- Phase: Vision, Experience, World, Systems, Content, UX, Audiovisual, Coherence, Demo Scope, Validation.
-- Type: Design, Research, Review, Validation, Documentation, Technical.
+- Game: GAME-001, GAME-002, etc.
+- Phase: Vision, Experience, World, Systems, Content, UX, Audiovisual, Coherence, Demo Scope, Validation, Production.
+- Work type: Design, Research, Review, Validation, Documentation, Technical.
 - Priority: P0, P1, P2, P3.
 - Risk: High, Medium, Low.
-- Target milestone.
+- Milestone (campo nativo).
 
 No duplicar el backlog completo como tarjetas; incorporar Issues que tengan una acción y resultado comprobable.
 

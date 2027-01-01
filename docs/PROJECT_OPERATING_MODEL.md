@@ -52,10 +52,10 @@ Mantener un único GitHub Project de nivel organización para el portafolio de A
 | Status | Backlog, Ready, In progress, In review, Blocked, Done |
 | Game | GAME-001, GAME-002, ... |
 | Phase | Vision, Experience, World, Systems, Content, UX, Audiovisual, Coherence, Demo Scope, Validation, Production |
-| Type | Design, Research, Review, Validation, Documentation, Technical |
+| Work type | Design, Research, Review, Validation, Documentation, Technical |
 | Priority | P0, P1, P2, P3 |
 | Risk | High, Medium, Low |
-| Target milestone | Milestone / gate correspondiente |
+| Milestone (campo nativo) | Milestone / gate correspondiente |
 
 Los campos Game y Phase deben permitir filtrar y agrupar trabajo de distintos juegos. No inventar fechas objetivo: solo añadir fechas cuando exista estimación y razón de calendario.
 

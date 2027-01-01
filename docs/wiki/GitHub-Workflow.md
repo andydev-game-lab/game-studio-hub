@@ -10,10 +10,10 @@ Campos compartidos:
 - Status: Backlog, Ready, In progress, In review, Blocked, Done.
 - Game: GAME-001, GAME-002, etc.
 - Phase: Vision, Experience, World, Systems, Content, UX, Audiovisual, Coherence, Demo Scope, Validation, Production.
-- Type: Design, Research, Review, Validation, Documentation, Technical.
+- Work type: Design, Research, Review, Validation, Documentation, Technical.
 - Priority: P0, P1, P2, P3.
 - Risk: High, Medium, Low.
-- Target milestone: gate o entrega correspondiente.
+- Milestone (campo nativo): gate o entrega correspondiente.
 
 Vistas: Portfolio, By game, By phase, Blocked, High risk y Ready.
 
@@ -29,9 +29,9 @@ Convención compartida: type:*, phase:*, priority:*, status:* y risk:*. Mantener
 ## Sincronización automática de Wiki
 El workflow `.github/workflows/sync-studio-wiki.yml` publica los Markdown de `docs/wiki/` en el repositorio Wiki cuando hay cambios en `main`, y también permite ejecución manual.
 
-Requisito de configuración: crear un secret de repositorio llamado `WIKI_PUSH_TOKEN` en Settings → Secrets and variables → Actions. Debe ser un fine-grained personal access token con acceso al repositorio `game-studio-hub.wiki` y permiso Contents: Read and write. No guardar el token en archivos, commits ni conversaciones.
+No requiere secretos ni tokens personales: usa el `GITHUB_TOKEN` temporal que GitHub Actions crea para cada ejecución, con permiso `contents: write` sobre este repositorio y su Wiki.
 
-Hasta que ese secret exista, el workflow no podrá publicar. Tras configurarlo, ejecutar el workflow manualmente una vez y comprobar que el commit aparece en la Wiki.
+Al publicar, los enlaces relativos de `docs/wiki/` se convierten en enlaces válidos para la Wiki. Editar siempre `docs/wiki/`, no la Wiki: la siguiente sincronización reemplaza las páginas con el mismo nombre.
 
 ## Verificación
 La documentación de un campo, vista, milestone o label no demuestra que el recurso exista. Confirmar en GitHub su creación, su alcance de organización y los repositorios vinculados antes de declararlo operativo.

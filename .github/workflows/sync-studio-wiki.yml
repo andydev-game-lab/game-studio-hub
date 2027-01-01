@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: studio-wiki-sync
@@ -21,29 +21,31 @@ jobs:
       - name: Check out studio hub
         uses: actions/checkout@v4
 
-      - name: Validate Wiki credentials
-        env:
-          WIKI_PUSH_TOKEN: ${{ secrets.WIKI_PUSH_TOKEN }}
-        run: |
-          if [ -z "$WIKI_PUSH_TOKEN" ]; then
-            echo "::error::Repository secret WIKI_PUSH_TOKEN is missing."
-            exit 1
-          fi
-
       - name: Publish Wiki pages
         env:
-          WIKI_PUSH_TOKEN: ${{ secrets.WIKI_PUSH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          git clone "https://x-access-token:${WIKI_PUSH_TOKEN}@github.com/andydev-game-lab/game-studio-hub.wiki.git" wiki
+          git clone "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" wiki
           cp docs/wiki/*.md wiki/
           cd wiki
+          # Repo-relative links do not resolve inside the Wiki.
+          blob="https://github.com/${GITHUB_REPOSITORY}/blob/main"
+          sed -i \
+            -e "s#](\.\./\.\./#](${blob}/#g" \
+            -e "s#](\.\./#](${blob}/docs/#g" \
+            -e 's#](\([A-Za-z0-9_-]*\)\.md)#](\1)#g' ./*.md
+          if grep -nE '\]\((\.\./|[A-Za-z0-9_-]+\.md\))' ./*.md; then
+            echo "::error::Unresolved relative links."
+            exit 1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
+          # Stage first so that new pages are detected too.
+          git add -- '*.md'
+          if git diff --cached --quiet; then
             echo "Wiki already up to date."
             exit 0
           fi
-          git add -- '*.md'
           git commit -m "docs(wiki): sync from studio hub"
-          git push origin master
+          git push origin HEAD:master
