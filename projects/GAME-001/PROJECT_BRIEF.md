@@ -307,7 +307,9 @@ Estado: dirección expresada por el usuario; principio general en exploración. 
 
 El usuario decidió que el diseño del estado físico se enfoque primero en las heridas y lesiones del protagonista, y que esta área tenga profundidad. Las necesidades generales de supervivencia —hambre, sed, temperatura y fatiga— quedan fuera de este primer foco y podrán tratarse por separado, sin asumir que ya forman parte del sistema de lesiones.
 
-La profundidad de las lesiones todavía debe diseñarse. No se han aprobado tipos concretos de heridas, zonas anatómicas, tratamientos, consecuencias, persistencia ni reglas de recuperación. La intención es explorar un sistema con consecuencias físicas legibles y significativas, coherente con la filosofía de interfaz mínima, sin reducirlo a una barra de vida.
+La dirección elegida es un sistema de daño anatómico localizado, inspirado parcialmente en *Project Zomboid*, pero deliberadamente reducido en complejidad. El jugador podrá sufrir heridas, mordidas, golpes y posiblemente infecciones. No habrá desmembramiento ni lesiones incapacitantes permanentes que hagan inviable continuar jugando. El tratamiento podrá incluir lavar, desinfectar y vendar las heridas. El dolor tendrá consecuencias funcionales: por ejemplo, puede dificultar apuntar u otras acciones.
+
+La intención es que las lesiones tengan consecuencias físicas significativas y legibles, coherentes con la filosofía de interfaz mínima, sin reducirlas a una barra de vida. Todavía no están definidos el catálogo completo de lesiones, su localización y gravedad, las reglas de infección, los tratamientos exactos, la persistencia, la recuperación ni el balance. Los ejemplos anteriores expresan la dirección del usuario, no una especificación cerrada.
 
 ## Alcance y límites actuales
 
