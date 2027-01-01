@@ -311,6 +311,10 @@ La dirección elegida es un sistema de daño anatómico localizado, inspirado pa
 
 El jugador debe poder morir como consecuencia de no atender adecuadamente situaciones físicas graves. La muerte es, por tanto, un resultado posible del sistema de lesiones y sus complicaciones, no un estado excluido por la simplificación. La evolución y los riesgos deberán comunicarse de manera legible y dar oportunidades razonables de actuar; evitar muertes arbitrarias o consecuencias inevitables que el jugador no pudiera comprender ni prevenir.
 
+La condición física general contará con una barra discreta y visible, que represente el deterioro acumulado por heridas y daño físico. Esta barra coexistirá con la información localizada de las lesiones; no sustituye la inspección ni explica por sí sola qué le ocurre al personaje.
+
+El sistema debe respetar la filosofía general de GAME-001: permitir tanto una aproximación detallada y metódica como una forma de jugar más directa y arcade. No se debe obligar a todos los jugadores a detenerse constantemente, realizar inspecciones prolongadas o seguir procedimientos lentos. Las señales físicas y consecuencias deben existir, pero consultar el detalle y atenderse debe ser ágil; el nivel de detalle puede ser aprovechado por quien quiera jugar de forma más cuidadosa. Las lesiones graves sí pueden imponer consecuencias reales, pero no se debe convertir la lentitud en requisito universal.
+
 La intención es que las lesiones tengan consecuencias físicas significativas y legibles, coherentes con la filosofía de interfaz mínima, sin reducirlas a una barra de vida. Todavía no están definidos el catálogo completo de lesiones, su localización y gravedad, las reglas de infección, los tratamientos exactos, la persistencia, la recuperación, las condiciones concretas de muerte ni el balance. Los ejemplos anteriores expresan la dirección del usuario, no una especificación cerrada.
 
 ## Alcance y límites actuales
