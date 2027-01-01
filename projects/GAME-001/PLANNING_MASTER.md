@@ -223,7 +223,7 @@ GitHub Issues puede utilizarse para trabajo accionable cuando empecemos a dividi
 
 | Etapa | Estado inicial | Nota |
 |---|---|---|
-| 0 — Preparación | In progress | Ya existen brief, backlog y registro de decisiones; falta consolidar la estructura de planificación. |
+| 0 — Preparación | In progress | Ya existen brief, backlog y plan maestro; falta crear el registro de decisiones y consolidar la estructura de planificación. |
 | 1 — Visión | Exploring | Hay identidad provisional; faltan decisiones y criterios. |
 | 2 — Experiencia y bucles | Exploring | Existe un bucle hipotético; falta precisión y validación. |
 | 3 — Mundo y ecología | Exploring | Se han conversado islas, biomas, flora, fauna y misterio; faltan reglas estructuradas. |
