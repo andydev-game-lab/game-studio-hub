@@ -250,6 +250,8 @@ Además del escalado general, la aparición de patrullas tendrá una dimensión 
 
 La presencia establecida implica que el lugar tiene una actividad o vigilancia previa, independiente de que el jugador la haya activado. La llegada de refuerzos después de un enfrentamiento puede existir como comportamiento adicional, pero no sustituye esta condición inicial y todavía no está definida.
 
+La vigilancia no siempre tiene que ser visible de inmediato. Según el lugar y su disposición, el jugador puede observar directamente a los guardias, detectar solo indicios parciales o no verlos hasta acercarse o investigar. Vehículos estacionados, luces, humo, voces, movimiento o actividad reciente pueden advertirle de una presencia humana sin revelar necesariamente cuántos guardias hay, dónde están exactamente ni qué protegen. La visibilidad y el ocultamiento se consideran parte del mismo diseño de presencia territorial, no un sistema independiente.
+
 La combinación de progresión del jugador y categoría del lugar determina el nivel de amenaza: el escalado general mantiene la relevancia de las patrullas a lo largo de la partida, mientras que los sitios de interés pueden presentar un desafío adicional. Falta definir categorías de lugares, qué justifica una presencia garantizada, cómo se comunica el riesgo y cómo evitar que la vigilancia revele demasiado o vuelva predecibles todos los descubrimientos.
 
 ### Información obtenida de patrullas
