@@ -126,8 +126,9 @@ El juego no busca ser un simulador estricto. La dirección aceptada es ofrecer u
 
 - **Cacería metódica:** el jugador puede rastrear, estudiar animales, preparar equipo, elegir munición, calcular distancias y trayectoria, utilizar armas de cerrojo o silenciadores y buscar impactos precisos.
 - **Cacería arcade:** el jugador puede priorizar encuentros rápidos, utilizar rifles de asalto o escopetas y enfrentarse directamente a los animales sin estudiar previamente cada señal.
-- Ambos estilos deben ser viables. La profundidad de los sistemas es una posibilidad que el jugador puede aprovechar, no una obligación para poder divertirse o abatir una presa.
-- La acción directa puede resolver un encuentro, pero no concede automáticamente el mismo conocimiento que observar, rastrear y estudiar al animal.
+- Ambos estilos deben ser viables, pero no tienen el mismo papel como orientación inicial: el juego impulsa y enseña primero la aproximación metódica, basada en observar, rastrear, interpretar y prepararse.
+- El juego también debe comunicar de forma clara que existe una alternativa arcade: el jugador puede optar por buscar el encuentro y actuar directamente, incluso con fuerza, sin que el juego lo trate como una forma incorrecta de jugar. Esa posibilidad puede comunicarse mediante diálogos, consejos o señales contextuales; el recurso concreto todavía no está decidido.
+- La profundidad de los sistemas es una posibilidad que el jugador puede aprovechar, no una obligación para poder divertirse o abatir una presa. El estilo directo debe seguir siendo funcional, aunque no proporcione automáticamente el mismo conocimiento ni las ventajas que se obtienen observando y estudiando.
 - El conocimiento funciona como recompensa: puede ayudar a reconocer rastros, identificar vulnerabilidades anatómicas, anticipar comportamientos y encontrar mejores oportunidades. No debe convertirse en una barrera obligatoria.
 
 ### Zonas de actividad y puntos de encuentro
