@@ -287,6 +287,22 @@ El jugador puede obtener pistas de ubicación por tres vías complementarias:
 
 La información tiene un coste en todos los casos: tiempo/esfuerzo, recursos o exposición táctica. Ninguna vía debe ser obligatoria.
 
+## Filosofía de interfaz y comunicación diegética — propuesta en exploración
+
+La dirección expresada por el usuario es una interfaz mínima, posiblemente casi nula. La información relevante debe comunicarse principalmente mediante el mundo, la observación y las acciones del propio jugador, en lugar de depender de indicadores permanentes, alertas o marcadores que expliquen lo que ocurre.
+
+Ejemplos de esta dirección:
+- No mostrar necesariamente un contador permanente de munición. El jugador podría tener que revisar manualmente el arma para conocer la munición restante.
+- Las patrullas no se anuncian con iconos o etiquetas de peligro; su presencia se deduce de señales ambientales, actividad y observación directa.
+- El estado de animales y amenazas se comunica mediante comportamiento, postura, sonidos, rastros y consecuencias físicas, no mediante barras o números.
+- El diario y los objetos/herramientas del jugador pueden servir para consultar información registrada, sin convertirse en una capa omnisciente que revele automáticamente el mundo.
+
+Recomendación de diseño: adoptar una interfaz diegética como principio rector, pero no confundir minimalismo con ocultar información injustamente. La información debe seguir siendo accesible mediante una acción deliberada, una señal perceptible o una herramienta coherente con el mundo. Por ejemplo, revisar el arma debe ser rápido, claro y fiable; no debería convertirse en una secuencia tediosa ni castigar al jugador por no recordar un dato invisible.
+
+La propuesta no implica eliminar toda interfaz. Elementos básicos de orientación o estado podrán mantenerse si son necesarios para la comprensión, accesibilidad o control. Tampoco se han definido todavía las excepciones, controles, animaciones ni el grado de realismo de cada inspección.
+
+Estado: dirección expresada por el usuario; principio general en exploración. La revisión manual de munición es un ejemplo explícito que debe conservarse, pero el diseño detallado aún está pendiente.
+
 ## Alcance y límites actuales
 
 - El objetivo es una demo/prototipo, no diseñar de entrada un juego completo.
