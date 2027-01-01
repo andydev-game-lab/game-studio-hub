@@ -335,9 +335,9 @@ Los vestigios pueden corresponder a organizaciones, grupos o periodos distintos.
 
 ### Primer contacto humano con la flora
 
-Como hipótesis narrativa inicial, antes de observar un dinosaurio de forma evidente, los primeros humanos o científicos que llegaron a la isla habrían notado que la flora era distinta a la conocida. La presencia de plantas con características prehistóricas habría motivado estudios botánicos y ecológicos y el establecimiento de un primer campamento de investigación.
+Como hipótesis narrativa inicial, la flora de la isla combina especies modernas y prehistóricas, igual que la fauna. Desde algunas costas, el paisaje puede parecer convencional, con palmeras, pinos y vegetación reconocible. El primer indicio humano no tiene por qué ser un bosque entero: podría ser un arbusto, una planta pequeña o una flor cuyas características no encajan con lo conocido. Ese hallazgo habría motivado estudios botánicos y ecológicos y, posteriormente, el establecimiento de un primer campamento de investigación.
 
 Durante la permanencia y el trabajo de campo, los exploradores habrían encontrado posteriormente fauna inusual y, con el tiempo, un dinosaurio de manera inequívoca. Esta secuencia se inspira en la idea de descubrir primero señales vegetales de un ecosistema antiguo, antes del primer encuentro evidente con grandes animales prehistóricos.
 
-Esta secuencia es una **hipótesis conceptual en desarrollo**, no una cronología definitiva ni una escena ya diseñada. Quedan pendientes la apariencia de la flora, el lugar del primer hallazgo, la reacción de los investigadores y cómo se comunica esa evidencia al jugador.
+Esta secuencia es una **hipótesis conceptual en desarrollo**, no una cronología definitiva ni una escena ya diseñada. Quedan pendientes la especie concreta, sus rasgos distintivos, el lugar del primer hallazgo, la reacción de los investigadores y cómo se comunica esa evidencia al jugador.
 
