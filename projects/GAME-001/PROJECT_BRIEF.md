@@ -309,7 +309,9 @@ El usuario decidió que el diseño del estado físico se enfoque primero en las 
 
 La dirección elegida es un sistema de daño anatómico localizado, inspirado parcialmente en *Project Zomboid*, pero deliberadamente reducido en complejidad. El jugador podrá sufrir heridas, mordidas, golpes y posiblemente infecciones. No habrá desmembramiento ni lesiones incapacitantes permanentes que hagan inviable continuar jugando. El tratamiento podrá incluir lavar, desinfectar y vendar las heridas. El dolor tendrá consecuencias funcionales: por ejemplo, puede dificultar apuntar u otras acciones.
 
-La intención es que las lesiones tengan consecuencias físicas significativas y legibles, coherentes con la filosofía de interfaz mínima, sin reducirlas a una barra de vida. Todavía no están definidos el catálogo completo de lesiones, su localización y gravedad, las reglas de infección, los tratamientos exactos, la persistencia, la recuperación ni el balance. Los ejemplos anteriores expresan la dirección del usuario, no una especificación cerrada.
+El jugador debe poder morir como consecuencia de no atender adecuadamente situaciones físicas graves. La muerte es, por tanto, un resultado posible del sistema de lesiones y sus complicaciones, no un estado excluido por la simplificación. La evolución y los riesgos deberán comunicarse de manera legible y dar oportunidades razonables de actuar; evitar muertes arbitrarias o consecuencias inevitables que el jugador no pudiera comprender ni prevenir.
+
+La intención es que las lesiones tengan consecuencias físicas significativas y legibles, coherentes con la filosofía de interfaz mínima, sin reducirlas a una barra de vida. Todavía no están definidos el catálogo completo de lesiones, su localización y gravedad, las reglas de infección, los tratamientos exactos, la persistencia, la recuperación, las condiciones concretas de muerte ni el balance. Los ejemplos anteriores expresan la dirección del usuario, no una especificación cerrada.
 
 ## Alcance y límites actuales
 
