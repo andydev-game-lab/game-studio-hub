@@ -81,9 +81,10 @@
 | DB-028 | Comerciantes fijos | Ubicaciones permanentes y especialidades con inventario rotatorio | Economía, abastecimiento, precios y descubrimiento | Captured | P2 |
 | DB-029 | Comerciantes itinerantes | Apariciones ocasionales y artículos raros/especializados | Frecuencia, señales y reglas de aparición | Captured | P3 |
 | DB-030 | Hallazgos únicos | Armas y vehículos pueden encontrarse en el mundo | Diseño de recompensas y equilibrio | Captured | P2 |
-| DB-031 | Patrullas humanas | Encuentros raros, hostiles y de origen ambiguo; un superviviente puede ser fuente de información sobre fauna a cambio de un soborno, con riesgo de alerta a refuerzos | Composición, frecuencia, negociación, fiabilidad de información y respuesta de refuerzos | Exploring | P1 |
+| DB-031 | Patrullas humanas | Encuentros raros, hostiles y de origen ambiguo; un superviviente puede ser fuente de información sobre fauna a cambio de un soborno, con riesgo de alerta a refuerzos. Su capacidad general debe progresar junto con el jugador para conservar relevancia sin anular sus mejoras. | Composición, escalones de progresión, frecuencia ordinaria, negociación, fiabilidad de información y respuesta de refuerzos | Exploring | P1 |
 | DB-032 | Sistema de señales | Disparos, vehículos, fogatas, humo, construcción y explosiones pueden atraer investigación | Propagación, percepción, clima, terreno y ruido ambiental | Exploring | P1 |
 | DB-033 | Interacción patrullas-fauna | Patrullas pueden disparar a animales, alterar manadas o atraer depredadores | Reglas y consecuencias sistémicas | Captured | P2 |
+| DB-044 | Presencia territorial de patrullas en puntos de interés | La cercanía a ruinas, instalaciones u otros lugares explorables aumenta mucho la probabilidad de patrullas. Algunos sitios seleccionados pueden garantizar su presencia y presentar una dificultad superior a un encuentro ordinario, como señal de que allí hay algo que descubrir o proteger. No todas las ruinas deben tener guardias. | Categorías de puntos de interés, criterios para presencia garantizada, dificultad relativa, señales que anticipan el riesgo y coherencia narrativa de la vigilancia | Exploring | P1 |
 
 ## Producción y dirección
 

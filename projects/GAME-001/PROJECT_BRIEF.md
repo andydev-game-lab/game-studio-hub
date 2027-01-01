@@ -237,7 +237,18 @@ El usuario ha establecido como requisito de diseño que las patrullas mejoren a 
 
 La intención no es igualar literalmente el equipo ni las estadísticas. Las patrullas suelen ser más numerosas, por lo que su número, coordinación, armamento, movilidad y control del terreno forman parte de su amenaza. El jugador debe conservar opciones reales para responder mediante preparación, conocimiento, equipo, posicionamiento, evasión o combate. Las mejoras del jugador deben seguir siendo valiosas y perceptibles: la evolución de las patrullas no debe anularlas mediante un escalado arbitrario.
 
-Quedan por definir el modelo de evolución de las patrullas, sus disparadores, escalones, composición, capacidades y criterios medibles de equilibrio. No se establece todavía si su progresión depende del tiempo, la región, los hitos del jugador, la actividad de las organizaciones o una combinación.
+Quedan por definir los escalones, composición, capacidades y criterios medibles de equilibrio del escalado. La dirección elegida para explorar es que la capacidad general de las patrullas aumente conforme progresa el jugador; la forma concreta de medir esa progresión sigue abierta.
+
+### Presencia territorial y puntos de interés
+
+Además del escalado general, la aparición de patrullas tendrá una dimensión territorial:
+
+- **Presencia ordinaria:** fuera de puntos especiales, las patrullas pueden aparecer de manera poco frecuente y responder a señales del jugador, sin convertirse en un castigo automático por cada acción.
+- **Áreas de interés:** la proximidad a ruinas, instalaciones abandonadas u otros lugares explorables puede elevar considerablemente la probabilidad de encontrar patrullas. Su presencia funciona como una señal indirecta de que el lugar podría ocultar algo importante.
+- **Sitios de interés vigilados:** algunos puntos seleccionados pueden tener presencia de patrullas garantizada o prácticamente garantizada. No se establece que todas las ruinas o puntos explorables deban tener guardias; la garantía se reserva para lugares cuyo contexto justifique vigilancia o actividad humana.
+- **Dificultad localizada:** las patrullas de estos sitios especiales serán más difíciles que un encuentro ordinario. La razón debe estar vinculada a la importancia, protección o actividad del lugar, no ser simplemente una subida arbitraria de estadísticas.
+
+La combinación de progresión del jugador y categoría del lugar determina el nivel de amenaza: el escalado general mantiene la relevancia de las patrullas a lo largo de la partida, mientras que los sitios de interés pueden presentar un desafío adicional. Falta definir categorías de lugares, qué justifica una presencia garantizada, cómo se comunica el riesgo y cómo evitar que la vigilancia revele demasiado o vuelva predecibles todos los descubrimientos.
 
 ### Información obtenida de patrullas
 
@@ -295,7 +306,8 @@ La información tiene un coste en todos los casos: tiempo/esfuerzo, recursos o e
 10. ¿Cómo se eligen y distribuyen los comerciantes?
 11. ¿Cómo se detectan, investigan y abandonan señales las patrullas?
 12. ¿Cómo se equilibra la progresión de vehículos?
-13. ¿Qué sistemas se excluyen explícitamente de la primera demo?
+13. ¿Cómo se combinan el escalado de patrullas con su presencia territorial y los puntos de interés vigilados?
+14. ¿Qué sistemas se excluyen explícitamente de la primera demo?
 
 ## Relación con documentación futura
 
