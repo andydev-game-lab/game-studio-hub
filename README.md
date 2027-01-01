@@ -8,10 +8,10 @@ Central source of truth for the studio's prototype and demo projects.
 - **Individual projects:** one private repository per demo, created from the template.
 
 ## Start here
-1. Review [the methodology](docs/METHODOLOGY.md).
-2. For GAME-001, follow the [design planning master plan](projects/GAME-001/PLANNING_MASTER.md).\n3. Check the [project registry](PROJECT_REGISTRY.md).
-4. Follow [New Project](docs/NEW_PROJECT.md) to create a project.
-5. Use the canonical structure in `game-template`.
+1. Review [the methodology](docs/METHODOLOGY.md).\n2. Review the [multi-project planning system](docs/PLANNING_SYSTEM.md).
+3. For GAME-001, follow the [design planning master plan](projects/GAME-001/PLANNING_MASTER.md).\n4. Check the [project registry](PROJECT_REGISTRY.md).
+5. Follow [New Project](docs/NEW_PROJECT.md) to create a project.
+6. Use the canonical structure in `game-template`.
 
 ## Scope
 The initial portfolio covers small, independently scoped playable demos/prototypes. Kaiju/IKARO is explicitly outside this initial registry and studio setup.
