@@ -9,9 +9,9 @@ Central source of truth for the studio's prototype and demo projects.
 
 ## Start here
 1. Review [the methodology](docs/METHODOLOGY.md).
-2. Check the [project registry](PROJECT_REGISTRY.md).
-3. Follow [New Project](docs/NEW_PROJECT.md) to create a project.
-4. Use the canonical structure in `game-template`.
+2. For GAME-001, follow the [design planning master plan](projects/GAME-001/PLANNING_MASTER.md).\n3. Check the [project registry](PROJECT_REGISTRY.md).
+4. Follow [New Project](docs/NEW_PROJECT.md) to create a project.
+5. Use the canonical structure in `game-template`.
 
 ## Scope
 The initial portfolio covers small, independently scoped playable demos/prototypes. Kaiju/IKARO is explicitly outside this initial registry and studio setup.
