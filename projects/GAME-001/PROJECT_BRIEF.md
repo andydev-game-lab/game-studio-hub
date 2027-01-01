@@ -303,6 +303,12 @@ La propuesta no implica eliminar toda interfaz. Elementos básicos de orientaci�
 
 Estado: dirección expresada por el usuario; principio general en exploración. La revisión manual de munición es un ejemplo explícito que debe conservarse, pero el diseño detallado aún está pendiente.
 
+## Estado físico del jugador — lesiones (dirección inicial)
+
+El usuario decidió que el diseño del estado físico se enfoque primero en las heridas y lesiones del protagonista, y que esta área tenga profundidad. Las necesidades generales de supervivencia —hambre, sed, temperatura y fatiga— quedan fuera de este primer foco y podrán tratarse por separado, sin asumir que ya forman parte del sistema de lesiones.
+
+La profundidad de las lesiones todavía debe diseñarse. No se han aprobado tipos concretos de heridas, zonas anatómicas, tratamientos, consecuencias, persistencia ni reglas de recuperación. La intención es explorar un sistema con consecuencias físicas legibles y significativas, coherente con la filosofía de interfaz mínima, sin reducirlo a una barra de vida.
+
 ## Alcance y límites actuales
 
 - El objetivo es una demo/prototipo, no diseñar de entrada un juego completo.
