@@ -21,3 +21,7 @@ The initial portfolio covers small, independently scoped playable demos/prototyp
 - Every project has a clear demo objective and explicit out-of-scope list.
 - Keep the shared template stable. Project-specific structural extensions must be documented and justified.
 - Record consequential design and technical decisions.
+
+## AI agent onboarding
+
+Before starting or resuming work, every AI agent must read [AGENTS.md](AGENTS.md). It defines the required onboarding sequence, source-of-truth rules, planning discipline, GitHub conventions, and session handoff format.
