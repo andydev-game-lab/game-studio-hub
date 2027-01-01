@@ -131,6 +131,18 @@ El juego no busca ser un simulador estricto. La dirección aceptada es ofrecer u
 - La profundidad de los sistemas es una posibilidad que el jugador puede aprovechar, no una obligación para poder divertirse o abatir una presa. El estilo directo debe seguir siendo funcional, aunque no proporcione automáticamente el mismo conocimiento ni las ventajas que se obtienen observando y estudiando.
 - El conocimiento funciona como recompensa: puede ayudar a reconocer rastros, identificar vulnerabilidades anatómicas, anticipar comportamientos y encontrar mejores oportunidades. No debe convertirse en una barrera obligatoria.
 
+### Combate y encuentros con fauna: tensión antes y durante el enfrentamiento
+
+La emoción de la cacería debe existir tanto en la preparación como en el enfrentamiento directo. El combate no comienza únicamente cuando el jugador dispara: localizar al animal, decidir qué arma y técnica utilizar y preparar el terreno forman parte central de la experiencia.
+
+- **Antes del contacto:** el jugador puede localizar al dinosaurio, estudiar la situación y decidir qué arma, técnica o estrategia emplear. Puede elegir el terreno y preparar una emboscada o intentar conducir al animal hacia una zona determinada.
+- **Interacción entre especies:** se contempla la posibilidad de redirigir a un dinosaurio hacia el territorio o la zona de actividad de otra especie para provocar un enfrentamiento entre animales. El resultado puede debilitar a uno de ellos y crear una oportunidad posterior. Esta posibilidad debe surgir de comportamientos e interacciones coherentes, no de una secuencia garantizada ni de un botón que resuelva el encuentro.
+- **Durante el enfrentamiento:** la planificación no elimina el peligro. El dinosaurio conserva autonomía y puede reaccionar de maneras difíciles de anticipar, presionar al jugador, desplazarlo o empujarlo hacia terrenos desfavorables, hacia su manada o hacia una zona que conoce y donde tiene ventaja.
+- **Dos fuentes de tensión complementarias:** la preparación genera anticipación y satisfacción estratégica; el contacto directo genera incertidumbre, peligro y adaptación sobre la marcha.
+- **Ambos estilos de juego se conservan:** el jugador metódico puede invertir más en observar y preparar el encuentro; el jugador arcade puede buscar una confrontación directa. Ninguno debe convertir a los animales en objetivos pasivos o simples enemigos de shooter: incluso en una partida directa, la fauna debe reaccionar de forma creíble y peligrosa.
+
+Estos puntos expresan la dirección de diseño. Todavía no se han definido reglas concretas de conducción, territorialidad aplicada al combate, provocación de enfrentamientos entre especies, empujones/desplazamiento del jugador ni probabilidades de comportamiento.
+
 ### Zonas de actividad y puntos de encuentro
 
 Se contempla una combinación de fauna dinámica y oportunidades de encuentro más predecibles:
