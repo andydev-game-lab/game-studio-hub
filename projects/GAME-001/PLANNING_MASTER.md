@@ -223,7 +223,7 @@ GitHub Issues puede utilizarse para trabajo accionable cuando empecemos a dividi
 
 | Etapa | Estado inicial | Nota |
 |---|---|---|
-| 0 — Preparación | In progress | Ya existen brief, backlog, plan maestro, PROJECT_MASTER y registro de decisiones; la estructura base está consolidada. |
+| 0 — Preparación | Completed | Línea base documental establecida; ver PROJECT_MASTER.md, PROJECT_BRIEF.md, DESIGN_BACKLOG.md y docs/DECISION_LOG.md. |
 | 1 — Visión | Exploring | Hay identidad provisional; faltan decisiones y criterios. |
 | 2 — Experiencia y bucles | Exploring | Existe un bucle hipotético; falta precisión y validación. |
 | 3 — Mundo y ecología | Exploring | Se han conversado islas, biomas, flora, fauna y misterio; faltan reglas estructuradas. |
@@ -236,3 +236,15 @@ GitHub Issues puede utilizarse para trabajo accionable cuando empecemos a dividi
 | 10 — Validación | Not started | Se diseñará cuando existan hipótesis y criterios comprobables. |
 
 **Siguiente actividad recomendada:** continuar definiendo mundo y ecología, actualmente el primer descubrimiento de flora prehistórica, usando este plan como guía. No hace falta saltar ahora a programación, arquitectura técnica ni producción.
+## 10. Cierre de etapa 0 — línea base
+
+**Estado: Completed.** G0 queda cerrado: existe una fuente de verdad navegable, el inventario de diseño está legible y se distinguen las ideas capturadas, los temas en exploración y las decisiones aceptadas.
+
+Evidencia:
+- PROJECT_MASTER.md identifica GAME-001, su ciclo de vida y sus documentos canónicos.
+- PROJECT_BRIEF.md conserva el concepto sin presentarlo como un GDD aprobado.
+- DESIGN_BACKLOG.md contiene el inventario de temas, preguntas, estados y prioridades; se corrigió la separación de las filas DB-043 y DB-042 sin alterar su significado.
+- docs/DECISION_LOG.md conserva el formato de registro y no inventa ADRs: todavía no hay decisiones formales de proyecto migradas a ese registro.
+- docs/PLANNING_SYSTEM.md y la Wiki del estudio establecen el proceso transversal.
+
+**Siguiente gate:** G1 — Visión e identidad. El cierre de G0 no aprueba la visión, el alcance de demo ni el inicio de producción.

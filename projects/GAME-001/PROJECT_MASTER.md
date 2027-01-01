@@ -21,7 +21,7 @@ Design a distinctive dinosaur-hunting and exploration experience, then define a 
 
 ## Current state
 - **Current phase:** Design / concept definition.
-- **Stage 0:** In progress; baseline and planning structure are being consolidated.
+- **Stage 0:** Complete; the planning baseline is established and the G0 exit criteria are documented in PLANNING_MASTER.md.
 - **Stages 1–3:** Exploring.
 - **Stage 4:** Captured / Exploring.
 - **Stages 5–7:** Captured.
