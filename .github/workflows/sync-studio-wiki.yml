@@ -1,0 +1,49 @@
+name: Sync studio documentation to Wiki
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/wiki/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: studio-wiki-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out studio hub
+        uses: actions/checkout@v4
+
+      - name: Validate Wiki credentials
+        env:
+          WIKI_PUSH_TOKEN: ${{ secrets.WIKI_PUSH_TOKEN }}
+        run: |
+          if [ -z "$WIKI_PUSH_TOKEN" ]; then
+            echo "::error::Repository secret WIKI_PUSH_TOKEN is missing."
+            exit 1
+          fi
+
+      - name: Publish Wiki pages
+        env:
+          WIKI_PUSH_TOKEN: ${{ secrets.WIKI_PUSH_TOKEN }}
+        run: |
+          set -euo pipefail
+          git clone "https://x-access-token:${WIKI_PUSH_TOKEN}@github.com/andydev-game-lab/game-studio-hub.wiki.git" wiki
+          cp docs/wiki/*.md wiki/
+          cd wiki
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "Wiki already up to date."
+            exit 0
+          fi
+          git add -- '*.md'
+          git commit -m "docs(wiki): sync from studio hub"
+          git push origin master
