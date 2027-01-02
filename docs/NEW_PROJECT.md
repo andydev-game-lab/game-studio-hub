@@ -13,10 +13,15 @@
 
 ## 3. Initialize documentation
 1. Fill in PROJECT_MASTER.md.
-2. Define the demo objective and explicit out-of-scope items.
-3. Complete the first pass of PROJECT_BRIEF.md, PLANNING_MASTER.md and DESIGN_BACKLOG.md.
-4. Add docs/DECISION_LOG.md when the first accepted project decision is made.
-5. Add GDD, system map, risks and validation documents when their content is justified.
+2. Define the bounded demo and explicit out-of-scope items.
+3. Complete PROJECT_BRIEF.md, PLANNING_MASTER.md and DESIGN_BACKLOG.md.
+4. Create and maintain docs/REFERENCES.md to record sources, concrete inspirations, adaptation intent and exclusions.
+5. Create and maintain docs/ART_DIRECTION.md to define the project's own visual identity and production rules.
+6. Add docs/DECISION_LOG.md when the first accepted project decision is made.
+7. Add GDD, system map, risks and validation documents when their content is justified.
+8. Link the references and art-direction documents from PROJECT_MASTER.md and relevant GDD sections.
+
+The two creative-direction documents are mandatory baseline artifacts. They may initially contain concise provisional statements and open questions; do not invent settled decisions merely to fill them.
 
 ## 4. Connect to studio tracking
 - Add the game's repository (or its actionable Issues) to the organization-level portfolio Project.
