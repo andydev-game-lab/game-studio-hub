@@ -23,12 +23,6 @@
 - **Known detail level:** Early concept. Setting, factions, scale, command granularity, sensors/intelligence, resource model, victory conditions and visual direction remain undefined.
 - **Status:** Parked — do not start design work yet.
 
-## IDEA-004 — Kaiju / TITAN WATCH / IKARO
-
-- **Concept captured:** A kaiju-related game concept previously discussed under the TITAN WATCH / IKARO notes.
-- **Known detail level:** Existing concept material may be revisited when explicitly requested. This entry intentionally does not promote it into the active portfolio or duplicate its design notes.
-- **Status:** Parked — keep outside the initial active project registry.
-
 ## Capture rules
 
 - GAME-001 (dinosaur hunting) remains the only active project in the current registry.
