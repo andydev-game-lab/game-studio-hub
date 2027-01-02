@@ -5,5 +5,10 @@
   "scripts": {
     "gallery:catalog": "node scripts/build-gallery-catalog.mjs",
     "gallery": "node server.mjs"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.3",
+    "marked": "^18.4.5",
+    "mermaid": "^13.0.0"
   }
 }
