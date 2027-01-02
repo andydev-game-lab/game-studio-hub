@@ -10,6 +10,7 @@
 7. Crear un Issue si existe trabajo concreto y verificable.
 8. Sincronizar la tarjeta del Project de organización.
 9. Dejar un handoff con estado, decisiones, bloqueos y siguiente acción.
+10. Revisar los checks automáticos de documentación y resolver cualquier fallo antes de integrar cambios.
 
 ## Madurez del diseño
 Captured → Exploring → Defined → Coherent → Validated → Accepted.
