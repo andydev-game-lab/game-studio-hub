@@ -17,6 +17,8 @@ Design a distinctive dinosaur-hunting and exploration experience, then define a 
 - [Planning master](PLANNING_MASTER.md) — design stages, gates and exit criteria.
 - [Design backlog](DESIGN_BACKLOG.md) — captured topics, questions and maturity.
 - [Decision log](docs/DECISION_LOG.md) — accepted project decisions and their history.
+- [References and inspirations](docs/REFERENCES.md) — source works, specific elements studied and adaptation intent.
+- [Art direction](docs/ART_DIRECTION.md) — visual identity and visual production rules.
 - [System notes](systems/) — detailed system explorations.
 
 ## Current state
@@ -31,11 +33,12 @@ Design a distinctive dinosaur-hunting and exploration experience, then define a 
 
 ## Operating rules
 1. The brief, planning master, backlog and decision log are the canonical sources for this game.
-2. Distinguish captured ideas, proposals, accepted decisions and validated evidence.
-3. Do not create implementation tasks until the design or validation outcome justifies them.
-4. Keep this game's backlog and decisions separate from other games.
-5. Use the organization-level GitHub Project for cross-project tracking; link only actionable Issues.
-6. When the project moves to its own repository, migrate these documents and update the hub registry and Wiki.
+2. References and art direction are mandatory project documents; keep them aligned with accepted design decisions.
+3. Distinguish captured ideas, proposals, accepted decisions and validated evidence.
+4. Do not create implementation tasks until the design or validation outcome justifies them.
+5. Keep this game's backlog and decisions separate from other games.
+6. Use the organization-level GitHub Project for cross-project tracking; link only actionable Issues.
+7. When the project moves to its own repository, migrate these documents and update the hub registry and Wiki.
 
 ## Next recommended design activity
 Continue the world and ecology exploration, starting with the first discovery of prehistoric flora. Keep it marked as a hypothesis until the relevant design choices are explicitly accepted.
