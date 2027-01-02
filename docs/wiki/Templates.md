@@ -8,6 +8,8 @@ Los repositorios individuales deben partir de [game-template](https://github.com
 - PROJECT_BRIEF.md — visión, fantasía, pilares y objetivo de demo.
 - PLANNING_MASTER.md — etapas, gates y criterios de salida.
 - DESIGN_BACKLOG.md — ideas, preguntas y temas de diseño.
+- docs/REFERENCES.md — referencias e inspiraciones concretas, análisis y adaptación propia. Obligatorio.
+- docs/ART_DIRECTION.md — identidad visual, reglas de arte y referencias visuales. Obligatorio.
 - docs/GDD.md — diseño consolidado cuando exista suficiente madurez.
 - docs/SYSTEM_MAP.md — relaciones y dependencias.
 - docs/DECISION_LOG.md — decisiones aceptadas y reemplazadas.
@@ -17,7 +19,10 @@ Los repositorios individuales deben partir de [game-template](https://github.com
 - planning/VALIDATION_PLAN.md — hipótesis y pruebas.
 - systems/<system-name>/SYSTEM_SPEC.md — especificación de un sistema.
 
-No crear archivos vacíos. Los documentos opcionales se incorporan cuando exista contenido real que mantener.
+## Criterio de uso
+Las referencias documentan qué se estudia, qué se adapta, qué se transforma y qué se evita. La dirección artística documenta la identidad propia y las reglas visuales que deben mantenerse. No se debe confundir una referencia con una decisión aprobada ni copiar assets ajenos.
+
+No crear archivos vacíos. Los dos documentos obligatorios pueden comenzar con un resumen provisional y preguntas abiertas, pero deben existir desde la línea base del proyecto.
 
 ## Modelo operativo
 Consulta [el modelo operativo del estudio](../PROJECT_OPERATING_MODEL.md) para la arquitectura multi-juego, el Project de organización y las reglas de coordinación.
