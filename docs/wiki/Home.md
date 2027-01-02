@@ -30,3 +30,4 @@ Bienvenido al centro de planificación del estudio. Esta Wiki es la puerta de en
 5. Las etapas se cierran con criterios verificables.
 6. Cada juego mantiene referencias/inspiraciones y dirección artística como parte de su línea de base documental.
 7. Las ideas aparcadas no son proyectos activos ni generan tareas hasta que se decida trabajarlas.
+8. La plantilla de juegos ejecuta validaciones automáticas en cada push y pull request; la Wiki se publica automáticamente desde docs/wiki/.
