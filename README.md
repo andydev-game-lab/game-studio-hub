@@ -16,8 +16,19 @@ Central source of truth for the studio's prototype and demo projects.
 6. Follow [New Project](docs/NEW_PROJECT.md) to create a project.
 7. Use the canonical structure in game-template.
 
+## Studio Gallery
+The repository includes **Studio Gallery**, a local visual explorer for the studio graph, active projects, Markdown documents and image assets.
+
+Run it with Node.js 20 or newer:
+
+```powershell
+npm run gallery
+```
+
+Open http://localhost:4173/studio-gallery/. No dependency installation is required. See [the Studio Gallery guide](studio-gallery/README.md).
+
 ## Scope
-The initial portfolio covers small, independently scoped playable demos/prototypes. Kaiju/IKARO is explicitly outside this initial registry and studio setup.
+The initial portfolio covers small, independently scoped playable demos/prototypes.
 
 ## Principles
 - GitHub is the source of truth; chat tools are for discussion and coordination.
@@ -26,5 +37,4 @@ The initial portfolio covers small, independently scoped playable demos/prototyp
 - Record consequential design and technical decisions.
 
 ## AI agent onboarding
-
 Before starting or resuming work, every AI agent must read [AGENTS.md](AGENTS.md). It defines the required onboarding sequence, source-of-truth rules, planning discipline, GitHub conventions, and session handoff format.

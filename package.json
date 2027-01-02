@@ -1,0 +1,9 @@
+{
+  "name": "andydev-game-studio-hub",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gallery:catalog": "node scripts/build-gallery-catalog.mjs",
+    "gallery": "node server.mjs"
+  }
+}

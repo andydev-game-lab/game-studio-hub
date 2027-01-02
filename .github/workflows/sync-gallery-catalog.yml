@@ -1,0 +1,41 @@
+name: Sync Studio Gallery catalog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "projects/**"
+      - "IDEAS_BACKLOG.md"
+      - "PROJECT_REGISTRY.md"
+      - "README.md"
+      - "scripts/build-gallery-catalog.mjs"
+      - "studio-gallery/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio-gallery-catalog
+  cancel-in-progress: true
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Generate catalog
+        run: node scripts/build-gallery-catalog.mjs
+      - name: Commit catalog when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add studio-gallery/catalog.json
+          if git diff --cached --quiet; then
+            echo "Catalog already up to date."
+            exit 0
+          fi
+          git commit -m "chore(gallery): sync project catalog"
+          git push

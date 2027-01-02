@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2027-01-02T02:42:52.249Z",
+  "studio": {
+    "name": "AndyDev Game Lab",
+    "repository": "andydev-game-lab/game-studio-hub"
+  },
+  "projects": [
+    {
+      "id": "GAME-001",
+      "name": "Cacería de dinosaurios",
+      "status": "Diseño",
+      "description": "Exploración, cacería y ecología emergente en un territorio habitado por fauna moderna y prehistórica.",
+      "root": "projects/GAME-001",
+      "cover": null,
+      "documents": [
+        {
+          "path": "projects/GAME-001/DESIGN_BACKLOG.md",
+          "title": "DESIGN BACKLOG",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/docs/ART_DIRECTION.md",
+          "title": "ART DIRECTION",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/docs/DECISION_LOG.md",
+          "title": "DECISION LOG",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/docs/REFERENCES.md",
+          "title": "REFERENCES",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/PLANNING_MASTER.md",
+          "title": "PLANNING MASTER",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/PROJECT_BRIEF.md",
+          "title": "PROJECT BRIEF",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/PROJECT_MASTER.md",
+          "title": "PROJECT MASTER",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/systems/fauna/individual-memory.md",
+          "title": "individual memory",
+          "group": "projects"
+        },
+        {
+          "path": "projects/GAME-001/systems/hunting/discovery-and-encounter-zones.md",
+          "title": "discovery and encounter zones",
+          "group": "projects"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "studioDocuments": [
+    {
+      "path": "docs/DECISION_LOG.md",
+      "title": "DECISION LOG",
+      "group": "docs"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "title": "METHODOLOGY",
+      "group": "docs"
+    },
+    {
+      "path": "docs/NEW_PROJECT.md",
+      "title": "NEW PROJECT",
+      "group": "docs"
+    },
+    {
+      "path": "docs/PLANNING_SYSTEM.md",
+      "title": "PLANNING SYSTEM",
+      "group": "docs"
+    },
+    {
+      "path": "docs/PROJECT_OPERATING_MODEL.md",
+      "title": "PROJECT OPERATING MODEL",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/AI-Agent-Guide.md",
+      "title": "AI Agent Guide",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/Decision-Policy.md",
+      "title": "Decision Policy",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/GitHub-Workflow.md",
+      "title": "GitHub Workflow",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/Home.md",
+      "title": "Home",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/Planning-Workflow.md",
+      "title": "Planning Workflow",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/Project-Directory.md",
+      "title": "Project Directory",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/References-and-Art-Direction.md",
+      "title": "References and Art Direction",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/Studio-Methodology.md",
+      "title": "Studio Methodology",
+      "group": "docs"
+    },
+    {
+      "path": "docs/wiki/Templates.md",
+      "title": "Templates",
+      "group": "docs"
+    },
+    {
+      "path": "PROJECT_REGISTRY.md",
+      "title": "PROJECT REGISTRY",
+      "group": "PROJECT_REGISTRY.md"
+    },
+    {
+      "path": "README.md",
+      "title": "README",
+      "group": "README.md"
+    }
+  ],
+  "ideas": [
+    {
+      "id": "IDEA-001",
+      "title": "Train in a dystopian world"
+    },
+    {
+      "id": "IDEA-002",
+      "title": "Zoo management game"
+    },
+    {
+      "id": "IDEA-003",
+      "title": "RTS de operaciones aéreas"
+    }
+  ],
+  "images": []
+}
