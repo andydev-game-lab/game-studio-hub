@@ -11,6 +11,7 @@
 5. Ninguna pregunta de planificación se hace sin una razón: debe cerrar una decisión, reducir un riesgo, aclarar una dependencia o satisfacer un criterio de salida.
 6. No considerar una etapa completa por cantidad de documentos; se completa por criterios verificables.
 7. La planificación es iterativa: las revisiones pueden reabrir decisiones previas.
+8. Todo juego debe mantener una documentación de referencias/inspiraciones y otra de dirección artística/visual. Pueden ser breves al inicio, pero ambas deben existir y evolucionar con el proyecto.
 
 ## Arquitectura de información
 
@@ -30,10 +31,11 @@ Responsable de:
 - Plan maestro de diseño y etapas.
 - Backlog de diseño específico.
 - GDD y mapa de sistemas.
+- Referencias e inspiraciones y su trazabilidad hacia decisiones/mecánicas.
+- Dirección artística y visual, incluyendo reglas y referencias visuales.
 - Especificaciones por sistema.
 - Registro de decisiones del juego.
 - Riesgos, hitos y validaciones.
-- Issues accionables del proyecto.
 
 ## Estructura recomendada por juego
 
@@ -47,6 +49,8 @@ docs/
   SYSTEM_MAP.md
   DECISION_LOG.md
   GLOSSARY.md
+  REFERENCES.md
+  ART_DIRECTION.md
 planning/
   ROADMAP.md
   MILESTONES.md
@@ -56,9 +60,37 @@ systems/
   <system-name>/
     SYSTEM_SPEC.md
     DECISIONS.md
+assets/
+  references/
+    README.md
 ```
 
-Los documentos se crean cuando el contenido lo justifica. No se deben crear archivos vacíos para aparentar avance.
+Los documentos se crean cuando el contenido lo justifica, excepto `REFERENCES.md` y `ART_DIRECTION.md`, que forman parte de la línea base documental obligatoria. Pueden comenzar con una declaración breve de alcance y preguntas abiertas; no se deben inventar decisiones para rellenarlos. Las imágenes de referencia deben tener origen, contexto y propósito registrados. No copiar assets protegidos ni asumir que una referencia concede derechos de uso.
+
+## Referencias e inspiraciones
+
+Registrar juegos, películas, libros, arte, fotografía, ciencia y otras fuentes por elemento concreto, no solo por nombre. Cada entrada debe explicar:
+- Fuente y elemento específico observado.
+- Qué funciona y por qué interesa al proyecto.
+- Qué se quiere estudiar o adaptar.
+- Qué se cambiará para ajustarlo a la identidad y necesidades del juego.
+- Qué se evita adoptar y por qué.
+- Mecánicas, decisiones o documentos del proyecto relacionados.
+
+Una referencia es material de análisis, no una especificación ni una instrucción de copia. Las referencias pueden ser mecánicas, narrativas, audiovisuales, técnicas o de experiencia.
+
+## Dirección artística y visual
+
+Documentar la identidad visual propia del juego y las reglas necesarias para sostenerla:
+- Estilo, técnica, escala, resolución y legibilidad.
+- Paleta, valores, contraste, materiales y texturas.
+- Iluminación, atmósfera, clima, composición y cámara.
+- Siluetas, proporciones, animación y lenguaje visual de personajes, criaturas, entornos y objetos.
+- UI/HUD e iconografía cuando corresponda.
+- Referencias visuales con fuente, elemento concreto y propósito.
+- Reglas de consistencia, excepciones deliberadas y preguntas abiertas.
+
+No confundir una referencia visual con la dirección aprobada. La dirección del proyecto debe explicar qué rasgos adopta, cuáles transforma y cuáles rechaza.
 
 ## Wiki del estudio
 
@@ -71,7 +103,8 @@ Páginas recomendadas:
 - Planning-Workflow: cómo se capturan ideas, se deciden y se validan.
 - GitHub-Workflow: uso de Issues, Projects, milestones y labels.
 - Decision-Policy: cuándo una conversación se convierte en decisión.
-- Templates: enlaces a plantillas vigentes.
+- Templates: enlaces a plantillas vigentes y documentos creativos obligatorios.
+- References-and-Art-Direction: criterios para documentar inspiraciones e identidad visual.
 
 Cada página debe enlazar al documento canónico en el repositorio cuando exista. Evitar duplicar contenido que luego pueda divergir.
 
