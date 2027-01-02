@@ -24,5 +24,6 @@ The registry tracks the studio's demo projects. Update it whenever a project is 
 ## Rules
 - Assign sequential IDs: `GAME-001`, `GAME-002`, etc. Never reuse an ID.
 - Each demo gets its own private repository created from [game-template](https://github.com/andydev-game-lab/game-template).
+- Every project must maintain `docs/REFERENCES.md` and `docs/ART_DIRECTION.md` as baseline creative-direction documents.
 - Keep this table concise; detailed context belongs in each project's `PROJECT_MASTER.md`.
 - Do not add Kaiju/IKARO to this initial registry.
