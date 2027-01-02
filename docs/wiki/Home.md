@@ -9,6 +9,7 @@ Bienvenido al centro de planificación del estudio. Esta Wiki es la puerta de en
 - [Flujo de trabajo en GitHub](GitHub-Workflow.md)
 - [Política de decisiones](Decision-Policy.md)
 - [Plantillas y estructura](Templates.md)
+- [Referencias e inspiración y dirección artística](References-and-Art-Direction.md)
 
 ## Proyectos activos
 - [GAME-001 — Cacería de dinosaurios](../../projects/GAME-001/PROJECT_BRIEF.md)
@@ -24,3 +25,4 @@ Bienvenido al centro de planificación del estudio. Esta Wiki es la puerta de en
 3. Las ideas no son decisiones hasta que se registran como tales.
 4. Los Issues representan trabajo accionable, no cada idea.
 5. Las etapas se cierran con criterios verificables.
+6. Cada juego mantiene referencias/inspiraciones y dirección artística como parte de su línea base documental.
