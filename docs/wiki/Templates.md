@@ -17,10 +17,13 @@ Los repositorios individuales deben partir de [game-template](https://github.com
 - planning/MILESTONES.md — entregables verificables.
 - planning/RISKS.md — riesgos y mitigaciones.
 - planning/VALIDATION_PLAN.md — hipótesis y pruebas.
-- systems/<system-name>/SYSTEM_SPEC.md — especificación de un sistema.
+- docs/SYSTEM_SPEC_TEMPLATE.md — plantilla reutilizable para especificar sistemas.
+- systems/<system-name>/SYSTEM_SPEC.md — especificación concreta de un sistema.
 
 ## Criterio de uso
 Las referencias documentan qué se estudia, qué se adapta, qué se transforma y qué se evita. La dirección artística documenta la identidad propia y las reglas visuales que deben mantenerse. No se debe confundir una referencia con una decisión aprobada ni copiar assets ajenos.
+
+La plantilla incluye validación automática de documentos obligatorios y enlaces Markdown locales mediante GitHub Actions en pushes y pull requests.
 
 No crear archivos vacíos. Los dos documentos obligatorios pueden comenzar con un resumen provisional y preguntas abiertas, pero deben existir desde la línea base del proyecto.
 
